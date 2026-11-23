@@ -168,9 +168,9 @@ class Sample extends PpciLibrary
          * online help
          */
 
-        $this->vue->help(_("objets/les-opérations-globales-sur-les-échantillons.html"), "helpsamplegroup");
-        $this->vue->help(_("gestion/chercher-les-échantillons.html"), "helpsamplesearch");
-        $this->vue->help(_("gestion/la-liste-des-échantillons.html"), "helpsamplelist");
+        $this->vue->help("sampleOperations", "helpsamplegroup");
+        $this->vue->help("sampleSearch", "helpsamplesearch");
+        $this->vue->help("sampleList", "helpsamplelist");
         return $this->vue->send();
     }
     function searchAjax()
@@ -326,9 +326,9 @@ class Sample extends PpciLibrary
         /**
          * add help link
          */
-        $this->vue->help(_("objets/les-échantillons.html"));
-        $this->vue->help(_("gestion/prêter-un-ou-plusieurs-échantillons.html"), "helpborrowing");
-        $this->vue->help(_("gestion/la-liste-des-échantillons.html"), "helpsamplelist");
+        $this->vue->help("sample");
+        $this->vue->help("sampleBorrowing", "helpborrowing");
+        $this->vue->help("sampleList", "helpsamplelist");
         $this->vue->set("sample", "moduleParent");
         $this->vue->set("gestion/sampleDisplay.tpl", "corps");
         return $this->vue->send();
@@ -739,13 +739,13 @@ class Sample extends PpciLibrary
         $this->vue->set($separator, "separator");
         isset($_REQUEST["utf8_encode"]) ? $encode = $_REQUEST["utf8_encode"] : $encode = 0;
         $this->vue->set($encode, "utf8_encode");
-        $this->vue->help(_("gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-un-logiciel-tiers.html"));
+        $this->vue->help("sampleImportExternal");
         return $this->vue->send();
     }
     function importStage2()
     {
         $this->vue = service("Smarty");
-        $this->vue->help(_("gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-un-logiciel-tiers.html"));
+        $this->vue->help("sampleImportExternal");
         unset($_SESSION["realfilename"]);
         if (file_exists($_FILES['upfile']['tmp_name'])) {
             try {

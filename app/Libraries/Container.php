@@ -88,7 +88,7 @@ class Container extends PpciLibrary
         /**
          * online help
          */
-        $this->vue->help(_("gestion/chercher-des-contenants.html"));
+        $this->vue->help("containerSearch");
         return $this->vue->send();
     }
     function display()
@@ -341,7 +341,7 @@ class Container extends PpciLibrary
         $this->vue = service('Smarty');
         $this->vue->set("gestion/containerImport.tpl", "corps");
         $this->vue->set(0, "utf8_encode");
-        $this->vue->help(_("gestion/importer-des-contenants-avec-leur-contenu-à-partir-d'un-fichier-json.html"));
+        $this->vue->help("containerImport");
         return $this->vue->send();
     }
     function importStage2()
@@ -349,7 +349,7 @@ class Container extends PpciLibrary
         unset($_SESSION["filename"]);
         $this->vue = service('Smarty');
         $this->vue->set("gestion/containerImport.tpl", "corps");
-        $this->vue->help(_("gestion/importer-des-contenants-avec-leur-contenu-à-partir-d'un-fichier-json.html"));
+        $this->vue->help("containerImport");
         if (file_exists($_FILES['upfile']['tmp_name'])) {
             /*
              * Deplacement du fichier dans le dossier temporaire
@@ -564,7 +564,7 @@ class Container extends PpciLibrary
     {
         $this->vue = service('Smarty');
         $this->vue->set("gestion/containerVerifyCyclic.tpl", "corps");
-        $this->vue->help(_("maintain/rechercher-des-mouvements-cycliques.html"));
+        $this->vue->help("containerVerifyCyclic");
         return $this->vue->send();
     }
     function verifyCyclicExec()

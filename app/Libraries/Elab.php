@@ -21,7 +21,7 @@ class Elab extends PpciLibrary
         $collection = new Collection;
         $this->vue->set($collection->getCollectionsFromLogin(), "collections");
         $this->vue->set("gestion/elab.tpl", "corps");
-        $this->vue->help(_("gestion/importer-des-échantillons-créés-avec-elabftw.html"));
+        $this->vue->help("elabImport");
         return $this->vue->send();
     }
 

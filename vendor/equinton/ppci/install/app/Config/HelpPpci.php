@@ -1,18 +1,15 @@
 <?php
 
-namespace app\Config;
+namespace Config;
 
-class HelpPpci
+use Ppci\Libraries\HelpPpci as LibrariesHelpPpci;
+
+class HelpPpci extends LibrariesHelpPpci
 {
-
-    protected $helps = [];
-
-    function getAddress(string $key)
+    function __construct()
     {
-        if (array_key_exists($key, $this->helps)) {
-            return ($this->helps[$key]);
-        } else {
-            return false;
-        }
+        $this->set("totp", _("identification/la-double-authentification.html"));
+        $this->set("groups", _("droits/les-groupes-d'utilisateurs.html"));
+        
     }
 }

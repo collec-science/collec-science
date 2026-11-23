@@ -22,7 +22,7 @@ class LoginGestionLib extends PpciLibrary
         $data = $this->dataclass->getlist();
         $vue->set($data, "data");
         $vue->set("ppci/ident/loginliste.tpl", "corps");
-        $vue->helpPpci("test");
+        $vue->help("test");
         return $vue->send();
     }
     function change()

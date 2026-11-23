@@ -7,7 +7,7 @@ use \Smarty\Smarty;
 use \Ppci\Config\SmartyParam;
 use \Ppci\Models\Menu;
 use \App\Libraries\BeforeDisplay;
-
+use Ppci\Libraries\HelpPpci;
 
 class SmartyPpci
 {
@@ -56,6 +56,7 @@ class SmartyPpci
     public $templateMain;
     protected \Smarty $smarty;
     protected $isSent = false;
+    public HelpPpci $helpPpci;
     /**
      * var @App
      */
@@ -203,8 +204,15 @@ class SmartyPpci
      *
      * @return void
      */
-    function help(string $address, $varname = "help")
+    function help(string $key, $varname = "help")
     {
+        /**
+         * @var HelpPpci
+         */
+        if (!isset($this->helpPpci)) {
+            $this->helpPpci = new HelpPpci;
+        }
+        $address = $this->helpPpci->get($key);
         if (!empty($address)) {
 
             $link = '<a href="' . $this->app->docroot . "/" . $address . '" target="online-help">' .
@@ -217,17 +225,6 @@ class SmartyPpci
 
             $this->htmlVars[] = $varname;
             $this->smarty->assign($varname, $link);
-        }
-    }
-    function helpPpci(string $key, $varname = "help")
-    {
-        /**
-         * @var HelpPpci
-         */
-        $helpPpci = service("HelpPpci");
-        $address = $helpPpci->get($key);
-        if ($address) {
-            $this->help( $address, $varname);
         }
     }
 }

@@ -36,7 +36,7 @@ class Odk extends PpciLibrary
         $this->vue = service('Smarty');
         $this->vue->set($this->dataclass->getList(), "data");
         $this->vue->set("odk/odkList.tpl", "corps");
-        $this->vue->help(_("odk/utiliser-odk-pour-importer-des-échantillons.html"));
+        $this->vue->help("odkImport");
         return $this->vue->send();
     }
     function change()
@@ -46,7 +46,7 @@ class Odk extends PpciLibrary
         $this->vue->set($_SESSION["collections"], "collections");
         $campaign = new Campaign;
         $this->vue->set($campaign->getList("campaign_name"), "campaigns");
-        $this->vue->help(_("odk/générer-le-formulaire-odk.html"));
+        $this->vue->help("odkForm");
         return $this->vue->send();
     }
     function display()
@@ -82,7 +82,7 @@ class Odk extends PpciLibrary
         /**
          * end
          */
-        $this->vue->help(_("odk/générer-le-formulaire-odk.html"));
+        $this->vue->help("odkForm");
         return $this->vue->send();
     }
     function write()
@@ -249,7 +249,7 @@ class Odk extends PpciLibrary
         $this->vue = service('Smarty');
         $this->vue->set($this->dataclass->getList(), "odks");
         $this->vue->set("odk/odkImport.tpl", "corps");
-        $this->vue->help(_("odk/importer-les-données-saisies-avec-odk-collect.html"));
+        $this->vue->help("odkData");
         return $this->vue->send();
     }
     function importExec(int $odkId, string $folder, string $filename)

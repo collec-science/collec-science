@@ -1,5 +1,12 @@
 <div class="container">
+    <div class="row align-items-center">
+		<div class="col-auto">
     <h2>{t}Modification d'un login (module de gestion des droits){/t}</h2>
+        </div>
+        <div class="col-auto">
+            {$help}
+        </div>
+    </div>
     <div class="container">
         <div class="row">
             <a href="aclloginList">

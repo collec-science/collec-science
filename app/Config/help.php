@@ -9,20 +9,13 @@ use Ppci\Libraries\HelpPpci;
  */ 
 $help->set("totp", _("identification/la-double-authentification.html"));
 $help->set("groups", _("droits/les-groupes-d'utilisateurs.html"));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
-$help->set("", _(""));
+$help->set("login", _(""));
+$help->set("aco", _(""));
+$help->set("acllogin", _(""));
+$help->set("dbparam", _("administration/les-paramètres-généraux-de-l'application.html"));
+$help->set("log", _(""));
+$help->set("errorLog", _(""));
+$help->set("backup", _("maintain/sauvegarder-la-base-de-données-avant-une-grosse-opération.html"));
 
 /**
  * Collec-Science
@@ -51,3 +44,12 @@ $help->set("sampleList", _("gestion/la-liste-des-échantillons.html"));
 $help->set("sample", _("objets/les-échantillons.html"));
 $help->set("sampleBorrowing", _("gestion/prêter-un-ou-plusieurs-échantillons.html"));
 $help->set("sampleImportExternal", _("gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-un-logiciel-tiers.html"));
+/*
+$help->set("", _(""));
+$help->set("", _(""));
+$help->set("", _(""));
+$help->set("", _(""));
+$help->set("", _(""));
+$help->set("", _(""));
+$help->set("", _(""));
+*/

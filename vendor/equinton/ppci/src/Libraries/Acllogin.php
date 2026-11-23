@@ -29,6 +29,7 @@ class Acllogin extends PpciLibrary
         }
         $vue->set($mails, "emails");
         $vue->set("ppci/droits/loginList.tpl", "corps");
+        $vue->help("acllogin");
         return $vue->send();
     }
     function change()
@@ -39,6 +40,7 @@ class Acllogin extends PpciLibrary
             $conf = service("IdentificationConfig");
             $vue->set($this->dataclass->getListDroits($data["login"], $this->appConfig->GACL_aco, $conf->LDAP), "loginDroits");
         }
+        $vue->help("acllogin");
         return $vue->send();
     }
     function write()

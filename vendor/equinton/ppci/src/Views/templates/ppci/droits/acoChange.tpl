@@ -1,5 +1,12 @@
 <div class="container">
-    <h2>{t}Modification du droit d'une application (module de gestion des droits){/t}</h2>
+    <div class="row align-items-center">
+        <div class="col-auto">
+            <h2>{t}Modification du droit d'une application (module de gestion des droits){/t}</h2>
+        </div>
+        <div class="col-auto">
+            {$help}
+        </div>
+    </div>
     <div class="row">
         <a href="appliList">
             <img src="display/images/list.png" height="25">

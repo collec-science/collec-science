@@ -22,8 +22,15 @@
 		});
 	});
 </script>
-<div class="container">{$help}
-	<h2>{t}Liste des logins déclarés dans la base de données{/t}</h2>
+<div class="container">
+	<div class="row align-items-center">
+		<div class="col-auto">
+			<h2>{t}Liste des logins déclarés dans la base de données{/t}</h2>
+		</div>
+		<div class="col-auto">
+			{$help}
+		</div>
+	</div>
 
 	<a href="loginChange?id=0">
 		<img src="display/images/new.png" height="25">
@@ -33,8 +40,7 @@
 		<div class="col-8">
 			<div class="row">
 				<div class="col-12">
-					<table class="table table-bordered table-hover datatable-searching display"
-						data-order='[[ 1, "asc" ]]'>
+					<table class="table table-bordered table-hover datatable-searching display" data-order='[[ 1, "asc" ]]'>
 						<thead>
 							<tr>
 								<th>{t}Login{/t}</th>

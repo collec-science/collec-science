@@ -1,6 +1,6 @@
 <div class="container">
     <div class="row align-items-center">
-        <div class="col-auto">"
+        <div class="col-auto">
             <h2>
                 {t}Vérification du compte avec la double authentification{/t}
             </h2>

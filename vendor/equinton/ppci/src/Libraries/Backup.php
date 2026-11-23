@@ -7,6 +7,7 @@ class Backup extends PpciLibrary
     {
         $vue = service("Smarty");
         $vue->set("ppci/backup.tpl", "corps");
+        $vue->help("backup");
         return $vue->send();
     }
 

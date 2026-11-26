@@ -1,5 +1,22 @@
 Nouveautés
 ============
+Version v27.0.0 du 1/12/2026
+-----------------------------
+Corrections de bugs :
+- lors de l'importation de contenants, il était possible de créer des doublons alors que le paramètre d'unicité avait été positionné
+- la documentation en anglais n'était plus disponible
+
+Nouveautés :
+- il est possible d'inhiber l'information sur le stockage des échantillons pour les utilisateurs non autorisés, c'est à dire ceux qui ne disposent pas de droits sur la collection
+- la création des CSV pour imprimer des étiquettes : il est maintenant possible de positionner un paramètre qui va remplacer les retours à la ligne par un espace, pour pouvoir utiliser des logiciels tiers qui gèrent mal le format CSV
+- il est maintenant possible d'importer des échantillons créés avec le logiciel ElabFTW. Collec-Science peut générer le code à insérer dans les modèles de ElabFTW pour permettre la saisie des variables indispensables à l'importation
+- il est maintenant possible de générer un modèle de formulaire ODK-Collect, puis d'importer les échantillons saisis avec ce logiciel (saisie sur le terrain)
+
+Technique :
+- quelques anomalies dans les noms des variables de configurations ont été corrigées
+- le README a été mis à jour pour tenir compte des évolutions de l'environnement du logiciel (doc, statut de maintenance, etc.)
+- la gestion de l'appel aux pages de documentation (aide en ligne) a été repensé pour permettre l'ajout de documentation pour les fonctions génériques du moteur utilisé pour développer Collec-Science
+
 Version v26.2.2 du 1/10/2026
 -----------------------------
 Corrections de bugs :

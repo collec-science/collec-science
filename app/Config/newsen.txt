@@ -1,6 +1,22 @@
 News
 ====================
 Translated with DeepL.com (free version)
+Version v27.0.0 of 1/12/2026
+-----------------------------
+Bug fixes:
+- when importing containers, it was possible to create duplicates even though the uniqueness setting had been enabled
+- the English documentation was no longer available
+
+New features:
+- It is now possible to hide sample storage information from unauthorised users, i.e. those without access rights to the collection
+- Creating CSV files for printing labels: it is now possible to set a parameter that replaces line breaks with a space, to enable the use of third-party software that does not handle the CSV format correctly
+- It is now possible to import samples created using the ElabFTW software. Collec-Science can generate the code to be inserted into ElabFTW templates to enable the entry of variables essential for import
+- It is now possible to generate an ODK-Collect form template, then import samples entered using this software (field data entry)
+
+Technical:
+- A few anomalies in the names of configuration variables have been corrected
+- The README has been updated to reflect changes to the software environment (documentation, maintenance status, etc.)
+- The way documentation pages (online help) are accessed has been redesigned to allow the addition of documentation for the generic functions of the engine used to develop Coll
 
 Version v26.2.2 of 1/10/2026
 -----------------------------

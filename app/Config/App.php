@@ -185,13 +185,13 @@ class App extends BaseConfig
      * Number of version
      * @var string
      */
-    public string $version = "v27.0.0b";
+    public string $version = "v27.0.0";
     /**
      * Date of version
      *
      * @var string
      */
-    public string $versionDate = "13/11/2026";
+    public string $versionDate = "01/12/2026";
     /**
      * Number of the database version
      *
@@ -325,7 +325,7 @@ class App extends BaseConfig
      *
      * @var string
      */
-    public $copyright = "Copyright © 2016-2026 - All rights reserved. Main author : Éric Quinton, for INRAE-EABX - Software distributed under AGPL license";
+    public $copyright = "Copyright © 2016-2027 - All rights reserved. Main author : Éric Quinton, for INRAE-EABX - Software distributed under AGPL license";
 
     /**
      * root of the doc (url)

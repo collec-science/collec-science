@@ -1,8 +1,20 @@
+#: ../../../app/Config/Help.php:12 ../../../app/Config/Help.php:13
+#: ../../../app/Config/Help.php:14 ../../../app/Config/Help.php:16
+#: ../../../app/Config/Help.php:17
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:10
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:11
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:12
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:13
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:14
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:15
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:16
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:17
+#: ../../../vendor/equinton/ppci/install/app/Config/help.php:18
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 11:54+0100\n"
+"POT-Creation-Date: 2026-11-26 16:10+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -10,7 +22,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 #. (itstool) path: menu/item@label
@@ -760,7 +772,7 @@ msgstr "Backup"
 
 #. (itstool) path: item/item@tooltip
 #: ../../Config/menu.xml:108
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:3
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:4
 msgid "Sauvegarde de la base de données"
 msgstr "Backup of the database"
 
@@ -1180,15 +1192,6 @@ msgstr "Could not import sampling locations"
 msgid "Impossible de charger le fichier à importer"
 msgstr "Unable to load the file to import"
 
-#: ../../../app/Libraries/Operation.php:34
-#: ../../../app/Libraries/Protocol.php:35
-msgid "parametres/les-protocoles-de-collecte.html"
-msgstr "parametres/les-protocoles-de-collecte.html"
-
-#: ../../../app/Libraries/Container.php:91
-msgid "gestion/chercher-des-contenants.html"
-msgstr ""
-
 #: ../../../app/Libraries/Container.php:124
 msgid ""
 "Affichage avec la liste de tous les échantillons présents dans le contenant, "
@@ -1214,13 +1217,6 @@ msgstr "No selected containers"
 #: ../../../app/Libraries/Container.php:335
 msgid "Aucun contenant n'a été sélectionné, l'exportation n'est pas possible"
 msgstr "No container has been selected, export is not possible"
-
-#: ../../../app/Libraries/Container.php:344
-#: ../../../app/Libraries/Container.php:352
-msgid ""
-"gestion/importer-des-contenants-avec-leur-contenu-à-partir-d'un-fichier-"
-"json.html"
-msgstr ""
 
 #: ../../../app/Libraries/Container.php:366
 #: ../../../app/Libraries/Campaign.php:129
@@ -1305,10 +1301,6 @@ msgid ""
 msgstr ""
 "No object has been selected, or no container for storage has been indicated"
 
-#: ../../../app/Libraries/Container.php:567
-msgid "maintain/rechercher-des-mouvements-cycliques.html"
-msgstr ""
-
 #: ../../../app/Libraries/Container.php:585
 #: ../../../app/Libraries/Sample.php:933
 msgid "Pas de statut sélectionné"
@@ -1372,7 +1364,7 @@ msgstr "Unable to save the attachment"
 #: ../../../app/Libraries/Movement.php:116
 #: ../../../app/Libraries/Movement.php:145
 #: ../../../vendor/equinton/ppci/src/Libraries/PpciLibrary.php:62
-#: ../../../vendor/equinton/ppci/src/Libraries/Dbparam.php:22
+#: ../../../vendor/equinton/ppci/src/Libraries/Dbparam.php:23
 msgid "Enregistrement effectué"
 msgstr "Saved"
 
@@ -1400,10 +1392,6 @@ msgstr "Sample example"
 msgid "obligatoire"
 msgstr "mandatory"
 
-#: ../../../app/Libraries/Campaign.php:42
-msgid "objets/les-campagnes.html"
-msgstr ""
-
 #: ../../../app/Libraries/Campaign.php:157
 #, php-format
 msgid "%s campagnes importées"
@@ -1413,14 +1401,6 @@ msgstr "%s imported campaigns"
 msgid "Impossible d'importer les campagnes"
 msgstr "Unable to import campaigns"
 
-#: ../../../app/Libraries/Odk.php:39
-msgid "odk/utiliser-odk-pour-importer-des-échantillons.html"
-msgstr ""
-
-#: ../../../app/Libraries/Odk.php:49 ../../../app/Libraries/Odk.php:85
-msgid "odk/générer-le-formulaire-odk.html"
-msgstr ""
-
 #: ../../../app/Libraries/Odk.php:155
 msgid "L'identifiant du formulaire n'a pas été fourni"
 msgstr "The form identifier has not been supplied"
@@ -1428,10 +1408,6 @@ msgstr "The form identifier has not been supplied"
 #: ../../../app/Libraries/Odk.php:162
 msgid "Le formulaire n'existe pas"
 msgstr "The form does not exist"
-
-#: ../../../app/Libraries/Odk.php:252
-msgid "odk/importer-les-données-saisies-avec-odk-collect.html"
-msgstr ""
 
 #: ../../../app/Libraries/Odk.php:269
 msgid ""
@@ -1484,26 +1460,6 @@ msgstr ""
 "A problem is occurred when execute the request. If it persist, contact your "
 "support"
 
-#: ../../../app/Libraries/Sample.php:171
-msgid "objets/les-opérations-globales-sur-les-échantillons.html"
-msgstr ""
-
-#: ../../../app/Libraries/Sample.php:172
-msgid "gestion/chercher-les-échantillons.html"
-msgstr ""
-
-#: ../../../app/Libraries/Sample.php:173 ../../../app/Libraries/Sample.php:331
-msgid "gestion/la-liste-des-échantillons.html"
-msgstr ""
-
-#: ../../../app/Libraries/Sample.php:329
-msgid "objets/les-échantillons.html"
-msgstr ""
-
-#: ../../../app/Libraries/Sample.php:330
-msgid "gestion/prêter-un-ou-plusieurs-échantillons.html"
-msgstr ""
-
 #: ../../../app/Libraries/Sample.php:342
 msgid ""
 "Vous ne disposez pas des droits nécessaires pour modifier cet échantillon"
@@ -1543,12 +1499,6 @@ msgstr "No sample selected, or borrower not specified"
 #: ../../../app/Libraries/Sample.php:730
 msgid "Aucun échantillon ne répond aux critères de recherche"
 msgstr "No samples met the search criteria"
-
-#: ../../../app/Libraries/Sample.php:742 ../../../app/Libraries/Sample.php:748
-msgid ""
-"gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-"
-"un-logiciel-tiers.html"
-msgstr ""
 
 #: ../../../app/Libraries/Sample.php:809
 #, php-format
@@ -1613,14 +1563,6 @@ msgstr ""
 #, php-format
 msgid "L'échantillon composé %s a été créé ou mis à jour"
 msgstr "The %s composite sample has been created or updated"
-
-#: ../../../app/Libraries/Metadata.php:42
-msgid "objets/les-métadonnées.html"
-msgstr ""
-
-#: ../../../app/Libraries/Metadata.php:43
-msgid "maintain/régénérer-les-modèles-de-métadonnées-ou-renommer-un-champ.html"
-msgstr ""
 
 #: ../../../app/Libraries/Metadata.php:139
 msgid "Métadonnée(s) importée(s)"
@@ -1730,11 +1672,8 @@ msgstr ""
 msgid "Le lot indiqué n'existe pas"
 msgstr "The lot indicated does not exist"
 
-#: ../../../app/Libraries/Elab.php:24
-msgid "gestion/importer-des-échantillons-créés-avec-elabftw.html"
-msgstr ""
-
 #: ../../../app/Libraries/Elab.php:40
+#: ../../../app/Models/DatasetTemplate.php:465
 msgid "Quantité présente dans l'échantillon"
 msgstr "Quantity available in the sample"
 
@@ -1742,21 +1681,21 @@ msgstr "Quantity available in the sample"
 msgid "Identifiant métier de l'échantillon parent"
 msgstr "identifier of the parent sample"
 
-#: ../../../app/Libraries/Elab.php:99
+#: ../../../app/Libraries/Elab.php:100
 msgid "La collection de destination n'est pas autorisée"
 msgstr "The destination collection is unauthorized"
 
-#: ../../../app/Libraries/Elab.php:135
+#: ../../../app/Libraries/Elab.php:136
 #, php-format
 msgid "Ligne %s : le parent n'est pas connu dans la base de données"
 msgstr "Line %s: the parent is unknown in the database"
 
-#: ../../../app/Libraries/Elab.php:159
+#: ../../../app/Libraries/Elab.php:160
 #, php-format
 msgid "%s échantillons créés"
 msgstr "%s samples created"
 
-#: ../../../app/Libraries/Elab.php:160
+#: ../../../app/Libraries/Elab.php:161
 #, php-format
 msgid "UID compris entre %1s et %2s"
 msgstr "UID between %1s and %2s"
@@ -1849,8 +1788,8 @@ msgstr ""
 #: ../../../app/Views/templates/export/datasetTemplateChange.tpl:67
 #: ../../../app/Views/templates/export/datasetColumnChange.tpl:113
 #: ../../../app/Views/templates/export/exportTemplateChange.tpl:86
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:128
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:214
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:135
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:221
 msgid "non"
 msgstr "no"
 
@@ -1915,12 +1854,12 @@ msgstr "no"
 #: ../../../app/Views/templates/export/exportTemplateChange.tpl:91
 #: ../../../app/Views/templates/export/datasetTemplateList.tpl:49
 #: ../../../app/Views/templates/export/datasetTemplateList.tpl:53
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:42
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:124
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:208
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:58
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:59
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:62
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:48
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:131
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:215
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:64
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:65
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:68
 msgid "oui"
 msgstr "yes"
 
@@ -2170,10 +2109,6 @@ msgstr "Writing to the collection by API is not authorized"
 msgid "Le fichier n'a pas pu être téléchargé"
 msgstr "The file could not be downloaded"
 
-#: ../../../app/Libraries/Collection.php:70
-msgid "parametres/les-collections.html"
-msgstr "parametres/les-collections.html"
-
 #: ../../../app/Libraries/Collection.php:201
 msgid "Une erreur s'est produite lors de l'envoi des emails"
 msgstr "An error occurred while sending emails"
@@ -2200,10 +2135,6 @@ msgstr "%s imported collections"
 msgid "Impossible d'importer les collections"
 msgstr "Unable to import collections"
 
-#: ../../../app/Libraries/Country.php:37
-msgid "parametres/les-pays.html"
-msgstr ""
-
 #: ../../../app/Libraries/Country.php:48
 msgid "Le fichier n'existe pas ou n'a pas pu être téléchargé"
 msgstr "The file don't exists or could not be downloaded"
@@ -2224,10 +2155,6 @@ msgstr "An error occurred when writing the document"
 #: ../../../app/Libraries/Document.php:280
 msgid "Les droits ne sont pas suffisants pour l'échantillon considéré"
 msgstr "Insufficient rights to the current sample"
-
-#: ../../../app/Libraries/Label.php:52 ../../../app/Libraries/Label.php:65
-msgid "parametres/créer-ou-modifier-un-modèle-d’étiquettes.html"
-msgstr "parametres/créer-ou-modifier-un-modèle-d’étiquettes.html"
 
 #: ../../../app/Libraries/Label.php:121
 #, php-format
@@ -2267,10 +2194,6 @@ msgstr "%d generated movement(s)"
 #: ../../../app/Libraries/Movement.php:201
 msgid "Erreur lors de la génération des mouvements"
 msgstr "Error while generating movements"
-
-#: ../../../app/Libraries/Movement.php:222
-msgid "maintain/visualiser-les-mouvements.html"
-msgstr ""
 
 #: ../../../app/Libraries/Movement.php:254
 msgid "Mouvement enregistré"
@@ -2552,10 +2475,6 @@ msgstr "The template %s does not exist"
 #: ../../../app/Models/DatasetTemplate.php:313
 msgid "Impossible de lire le modèle à dupliquer"
 msgstr "Unable to read the model to duplicate"
-
-#: ../../../app/Models/DatasetTemplate.php:461
-msgid "quantité"
-msgstr "quantity"
 
 #: ../../../app/Models/Sample.php:282
 msgid "L'identifiant métier n'a pas été fourni"
@@ -2921,6 +2840,134 @@ msgstr "The requested operation is unavailable"
 msgid "Vous ne disposez pas des droits suffisants pour cette opération"
 msgstr "You do not have the necessary rights tfor this operation"
 
+#: ../../../app/Config/Help.php:10
+msgid "identification/la-double-authentification.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:11
+msgid "droits/les-groupes-d'utilisateurs.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:15
+msgid "administration/les-paramètres-généraux-de-l'application.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:18
+msgid "maintain/sauvegarder-la-base-de-données-avant-une-grosse-opération.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:23
+msgid "objets/les-campagnes.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:24
+msgid "parametres/les-collections.html"
+msgstr "parametres/les-collections.html"
+
+#: ../../../app/Config/Help.php:25
+msgid "gestion/chercher-des-contenants.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:26
+msgid ""
+"gestion/importer-des-contenants-avec-leur-contenu-à-partir-d'un-fichier-"
+"json.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:27
+msgid "maintain/rechercher-des-mouvements-cycliques.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:28
+msgid "parametres/les-pays.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:29
+msgid ""
+"gestion/préparer-un-modèle-"
+"d'exportation.html#Décrire_les_colonnes_dans_le_modèle_de_jeu_de_données_0"
+msgstr ""
+
+#: ../../../app/Config/Help.php:30
+msgid ""
+"gestion/préparer-un-modèle-"
+"d'exportation.html#Créer_un_modèle_de_jeu_de_données_0"
+msgstr ""
+
+#: ../../../app/Config/Help.php:31
+msgid "gestion/importer-des-échantillons-créés-avec-elabftw.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:32
+msgid "parametres/créer-ou-modifier-un-modèle-d’étiquettes.html"
+msgstr "parametres/créer-ou-modifier-un-modèle-d’étiquettes.html"
+
+#: ../../../app/Config/Help.php:33
+msgid "objets/les-métadonnées.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:34
+msgid "maintain/régénérer-les-modèles-de-métadonnées-ou-renommer-un-champ.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:35
+msgid "maintain/visualiser-les-mouvements.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:36
+msgid "odk/utiliser-odk-pour-importer-des-échantillons.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:37
+msgid "odk/générer-le-formulaire-odk.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:38
+msgid "odk/importer-les-données-saisies-avec-odk-collect.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:39 ../../../app/Config/Help.php:40
+msgid "parametres/les-protocoles-de-collecte.html"
+msgstr "parametres/les-protocoles-de-collecte.html"
+
+#: ../../../app/Config/Help.php:41
+msgid "objets/les-opérations-globales-sur-les-échantillons.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:42
+msgid "gestion/chercher-les-échantillons.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:43
+msgid "gestion/la-liste-des-échantillons.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:44
+msgid "objets/les-échantillons.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:45
+msgid "gestion/prêter-un-ou-plusieurs-échantillons.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:46
+msgid ""
+"gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-"
+"un-logiciel-tiers.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:50
+msgid "gestion/pour-les-utilisateurs.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:51
+msgid "gestion/pour-les-administrateurs-métiers.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:52
+msgid "administration/administration-technique.html"
+msgstr ""
+
 #: ../../../vendor/equinton/ppci/src/Filters/DbversioncheckFilter.php:44
 #, php-format
 msgid ""
@@ -2963,7 +3010,7 @@ msgstr ""
 "You must activate dual TOTP identification to access the administration "
 "modules"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:55
+#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:57
 msgid ""
 "Les informations fournies sont insuffisantes pour valider la création de la "
 "double identification"
@@ -2971,24 +3018,24 @@ msgstr ""
 "The information provided is insufficient to validate the creation of double "
 "identification"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:65
+#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:67
 msgid "La double authentification est maintenant activée."
 msgstr "The dual authentication is activate now."
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:74
+#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:76
 msgid "Le code fourni n'a pu être vérifié"
 msgstr "The code provided could not be verified"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:106
+#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:108
 msgid "Vous êtes maintenant connecté"
 msgstr "You are now logged in"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:132
-#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:161
+#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:134
+#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:163
 msgid "Le code TOTP rentré n'a pas été reconnu"
 msgstr "The TOTP code entered was not recognised"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:151
+#: ../../../vendor/equinton/ppci/src/Libraries/Totp.php:153
 msgid "L'identification TOTP n'a pas été activée"
 msgstr "TOTP identification has not been activated"
 
@@ -3045,7 +3092,7 @@ msgstr "Password reset is not enabled for this application"
 
 #: ../../../vendor/equinton/ppci/src/Libraries/PasswordLost.php:84
 #: ../../../vendor/equinton/ppci/src/Libraries/PasswordLost.php:109
-#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:84
+#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:89
 #: ../../../vendor/equinton/ppci/src/Models/LoginGestion.php:464
 #: ../../../vendor/equinton/ppci/src/Models/LoginGestion.php:521
 msgid ""
@@ -3068,11 +3115,11 @@ msgstr ""
 "Password reset is not enabled for this application, or the token has not "
 "been supplied"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Backup.php:37
+#: ../../../vendor/equinton/ppci/src/Libraries/Backup.php:38
 msgid "Fichier généré. Vérifiez son contenu !"
 msgstr "File generated. Check its contents!"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Backup.php:40
+#: ../../../vendor/equinton/ppci/src/Libraries/Backup.php:41
 msgid "Le fichier de backup n'a pas été généré"
 msgstr "The backup file was not generated"
 
@@ -3092,16 +3139,16 @@ msgstr "Data transmitted :"
 msgid "Un problème a été rencontré lors de l'envoi du mail"
 msgstr "Problem encountered when sending email"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:62
+#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:67
 msgid "Problème rencontré lors de l'enregistrement"
 msgstr "Problem encountered when recording"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:98
+#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:103
 #, php-format
 msgid "%s - changement de mot de passe"
 msgstr "%s - change password"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:108
+#: ../../../vendor/equinton/ppci/src/Libraries/LoginGestionLib.php:113
 msgid "La modification du mot de passe a été enregistrée"
 msgstr "The password change has been saved"
 
@@ -3162,14 +3209,14 @@ msgstr "The file cannot be sent to the browser"
 msgid "Aucun contenu disponible"
 msgstr "No content available"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Views/SmartyPpci.php:100
+#: ../../../vendor/equinton/ppci/src/Libraries/Views/SmartyPpci.php:101
 #, php-format
 msgid ""
 "Mode développement - base de données : pgsql:host=%1s;dbname=%2s - schema : "
 "%3s"
 msgstr "Development mode - database: pgsql:host=%1s;dbname=%2s - schema: %3s"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Views/SmartyPpci.php:212
+#: ../../../vendor/equinton/ppci/src/Libraries/Views/SmartyPpci.php:220
 msgid "Aide en ligne"
 msgstr "Online help"
 
@@ -3185,7 +3232,7 @@ msgstr ""
 "The name of the file to be exported has not been entered and no data is "
 "available for export."
 
-#: ../../../vendor/equinton/ppci/src/Libraries/Dbparam.php:30
+#: ../../../vendor/equinton/ppci/src/Libraries/Dbparam.php:31
 msgid "Problème lors de l'écriture dans la base de données"
 msgstr "Problem encountered when writing to the database"
 
@@ -3948,7 +3995,7 @@ msgstr "Remaining quantity"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:782
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:511
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:54
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:59
 msgid "Commentaires"
 msgstr "Comment"
 
@@ -4070,7 +4117,7 @@ msgstr "Due date:"
 #: ../../../app/Views/templates/gestion/eventSearchList.tpl:351
 #: ../../../app/Views/templates/param/metadataFieldChange.tpl:117
 #: ../../../app/Views/templates/param/borrowerDisplay.tpl:80
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:52
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:57
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/lastConnections.tpl:8
 msgid "Date"
 msgstr "Date"
@@ -4381,12 +4428,12 @@ msgstr "Date/time:"
 #: ../../../app/Views/templates/export/datasetTemplateChange.tpl:121
 #: ../../../app/Views/templates/export/datasetColumnChange.tpl:156
 #: ../../../app/Views/templates/export/exportTemplateChange.tpl:120
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:48
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:52
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:55
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:59
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupChange.tpl:62
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliChange.tpl:26
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:234
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:26
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:241
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:35
 msgid "Donnée obligatoire"
 msgstr "Mandatory data"
 
@@ -4563,16 +4610,16 @@ msgstr "Value:"
 #: ../../../app/Views/templates/export/datasetColumnChange.tpl:160
 #: ../../../app/Views/templates/export/exportTemplateChange.tpl:124
 #: ../../../app/Views/templates/export/exportChange.tpl:44
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:52
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:20
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:59
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:27
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupChange.tpl:15
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliChange.tpl:30
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:60
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:67
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginChangePassword.tpl:132
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:238
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:30
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:20
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:35
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:245
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:39
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:27
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:41
 msgid "Valider"
 msgstr "Save and return"
 
@@ -4622,11 +4669,11 @@ msgstr "Save and return"
 #: ../../../app/Views/templates/export/exportTemplateChange.tpl:128
 #: ../../../app/Views/templates/export/exportChange.tpl:48
 #: ../../../app/Views/templates/request/requestChange.tpl:121
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:56
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:24
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:63
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:31
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupChange.tpl:19
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliChange.tpl:34
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:242
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:249
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/request/requestChange.tpl:99
 msgid "Supprimer"
 msgstr "Delete"
@@ -4877,7 +4924,7 @@ msgstr "Save and run"
 #: ../../../app/Views/templates/gestion/containerSearchTab.tpl:307
 #: ../../../app/Views/templates/gestion/eventSearchList.tpl:332
 #: ../../../app/Views/templates/export/lotList.tpl:42
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:30
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:35
 msgid "Rechercher"
 msgstr "Search"
 
@@ -5007,7 +5054,7 @@ msgstr "Technical date of the last change"
 #: ../../../app/Views/templates/gestion/sampleSearchTab.tpl:561
 #: ../../../app/Views/templates/gestion/sampleSearchTab.tpl:585
 #: ../../../app/Views/templates/gestion/containerSearchTab.tpl:282
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:34
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:39
 msgid "du :"
 msgstr "from :"
 
@@ -5015,7 +5062,7 @@ msgstr "from :"
 #: ../../../app/Views/templates/gestion/sampleSearchTab.tpl:589
 #: ../../../app/Views/templates/gestion/containerSearchTab.tpl:286
 #: ../../../app/Views/templates/gestion/eventSearchList.tpl:288
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:38
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:43
 msgid "au :"
 msgstr "to:"
 
@@ -5213,7 +5260,7 @@ msgstr "Reason"
 #: ../../../app/Views/templates/gestion/objectMovementList.tpl:12
 #: ../../../app/Views/templates/gestion/storageList.tpl:13
 #: ../../../app/Views/templates/param/printerList.tpl:16
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:24
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:30
 msgid "Utilisateur"
 msgstr "User"
 
@@ -5230,8 +5277,8 @@ msgid "Login à rechercher :"
 msgstr "Login to search:"
 
 #: ../../../app/Views/templates/gestion/movementList.tpl:40
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:40
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:55
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:46
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:60
 msgid "Login"
 msgstr "Login"
 
@@ -5793,15 +5840,15 @@ msgstr "Name of the document"
 #: ../../../app/Views/templates/param/sampleTypeList.tpl:29
 #: ../../../app/Views/templates/export/exportTemplateList.tpl:19
 #: ../../../app/Views/templates/request/requestList.tpl:13
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:14
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:20
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/request/requestList.tpl:11
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:12
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:19
 msgid "Description"
 msgstr "Description"
 
 #: ../../../app/Views/templates/gestion/documentList.tpl:57
 #: ../../../app/Views/templates/gestion/documentExternalList.tpl:6
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrorlist.tpl:10
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrorlist.tpl:15
 msgid "Taille"
 msgstr "Size"
 
@@ -6231,7 +6278,7 @@ msgstr "Event detail"
 #: ../../../app/Views/templates/param/campaignList.tpl:68
 #: ../../../app/Views/templates/param/campaignList.tpl:69
 #: ../../../app/Views/templates/param/labelList.tpl:25
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:12
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:18
 msgid "Modifier"
 msgstr "Edit"
 
@@ -6764,7 +6811,7 @@ msgstr "Detail"
 #: ../../../app/Views/templates/param/collectionDisplay.tpl:34
 #: ../../../app/Views/templates/export/datasetTemplateDisplay.tpl:58
 #: ../../../app/Views/templates/export/datasetTemplateList.tpl:40
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:14
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:20
 msgid "Modifier..."
 msgstr "Edit"
 
@@ -6861,7 +6908,7 @@ msgstr "Create / Edit a sample or a sub-sample return"
 #: ../../../app/Views/templates/gestion/eventChange.tpl:46
 #: ../../../app/Views/templates/gestion/movementChange.tpl:289
 #: ../../../app/Views/templates/gestion/eventSearchList.tpl:411
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:113
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:120
 msgid "Date :"
 msgstr "Date:"
 
@@ -7390,7 +7437,7 @@ msgid "Nom de la rubrique"
 msgstr "Section name"
 
 #: ../../../app/Views/templates/odk/odkChoice.tpl:6
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:11
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:18
 msgid "Valeur"
 msgstr "Value"
 
@@ -8205,7 +8252,7 @@ msgid "Réglementations applicables"
 msgstr "Applicable regulations"
 
 #: ../../../app/Views/templates/param/campaignDisplay.tpl:41
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:67
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:74
 msgid "Droits attribués"
 msgstr "Rights granted"
 
@@ -8646,7 +8693,7 @@ msgid "Création - Modification d'un référent"
 msgstr "Create / Edit a referent"
 
 #: ../../../app/Views/templates/param/referentChange.tpl:22
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:101
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:108
 msgid "Prénom :"
 msgstr "First name:"
 
@@ -10310,14 +10357,14 @@ msgstr "Duplicate the request"
 msgid "Date de dernière modification d'un échantillon"
 msgstr "Date of last change of a sample"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:6
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:11
 msgid ""
 "Ce module est destiné à réaliser une sauvegarde exceptionnelle de la base de "
 "données"
 msgstr ""
 "This module is designed to realize an exceptional backup of the database"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:7
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:12
 msgid ""
 "En aucun cas, il se substitue à la procédure de sauvegarde automatique qui "
 "doit avoir été implémentée dans le serveur"
@@ -10325,13 +10372,13 @@ msgstr ""
 "In no case does it replace the automated backup procedure that must have "
 "been implemented in the server"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:8
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:13
 msgid ""
 "La sauvegarde peut échouer si la taille de la base de données est trop "
 "importante."
 msgstr "The backup may fail if the size of the database is too large."
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:9
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:14
 msgid ""
 "Après avoir récupéré le fichier généré, assurez-vous qu'il contient bien les "
 "informations (fichier .sql dans le fichier compressé au format gzip)"
@@ -10339,7 +10386,7 @@ msgstr ""
 "After downloading the generated file, make sure it contains the information "
 "(.sql file in the gzip compressed file)."
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:18
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/backup.tpl:23
 msgid "Déclencher la sauvegarde"
 msgstr "Process to the backup"
 
@@ -10381,11 +10428,11 @@ msgid ""
 "administrateurs !"
 msgstr "You can ask your administrators to update your platform!"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrorlist.tpl:3
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrorlist.tpl:4
 msgid "Liste des fichiers d'erreur"
 msgstr "List of error files"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrorlist.tpl:9
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrorlist.tpl:14
 msgid "Fichier"
 msgstr "File"
 
@@ -10401,23 +10448,23 @@ msgstr "Content"
 msgid "Contenu du fichier "
 msgstr "File content"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:2
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:4
 msgid "Liste des groupes de logins"
 msgstr "List of groups of logins"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:6
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:14
 msgid "Nouveau groupe racine..."
 msgstr "New root group"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:11
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:19
 msgid "Nom du groupe"
 msgstr "Name of the group"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:12
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:20
 msgid "Nombre de logins déclarés"
 msgstr "Number of logins declared"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:13
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/groupList.tpl:21
 msgid "Rajouter un groupe fils"
 msgstr "Add a child group"
 
@@ -10426,99 +10473,99 @@ msgstr "Add a child group"
 msgid "Adresses enregistrées dans le presse-papiers"
 msgstr "Addresses saved in the clipboard"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:15
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:17
 msgid "Liste des logins déclarés dans le module de gestion des droits"
 msgstr "List of logins declared in the rights management module"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:18
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:25
 msgid "Nouveau login..."
 msgstr "New login"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:25
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:31
 msgid "Login employé"
 msgstr "Login used"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:26
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:32
 msgid "Email"
 msgstr "Email"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:27
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:33
 msgid "Double identification activée ?"
 msgstr "Dual authentication activate?"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:54
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:78
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:60
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:84
 msgid "Adresses mails :"
 msgstr "Email addresses:"
 
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:4
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:6
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:13
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliChange.tpl:6
 msgid "Retour à la liste des applications"
 msgstr "Back to the list of applications"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:7
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:8
 msgid "Liste des droits disponibles pour l'application"
 msgstr "List of available rights for the application"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:19
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:25
 msgid "Nouveau droit..."
 msgstr "New right"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:25
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliDisplay.tpl:31
 msgid "Nom du droit d'accès"
 msgstr "Name of the access right"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:2
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:4
 msgid "Liste des applications disponibles dans le module de gestion des droits"
 msgstr "List of applications available in the rights management module"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:6
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:13
 msgid "Nouvelle application..."
 msgstr "New application"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:13
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/appliList.tpl:19
 msgid "Nom de l'application"
 msgstr "Name of the application"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:2
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:4
 msgid "Modification d'un login (module de gestion des droits)"
 msgstr "Edit login (rights management module)"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:7
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:81
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:14
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:88
 msgid "Retour à la liste des logins"
 msgstr "Back to the list of logins"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:17
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:24
 msgid "Nom de l'utilisateur :"
 msgstr "Username:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:25
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:32
 msgid "Login utilisé :"
 msgstr "Login used:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:33
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:40
 msgid "Adresse email :"
 msgstr "Email address:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:41
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginChange.tpl:48
 msgid "Désactiver l'identification à double facteur :"
 msgstr "Disable dual-factor identification:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:2
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:4
 msgid "Modification du droit d'une application (module de gestion des droits)"
 msgstr "Modify the right of an application (rights management module)"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:9
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:16
 msgid "Retour à"
 msgstr "Back to"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:31
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:38
 msgid "Nom du droit utilisé dans l'application :"
 msgstr "Name of the right used in the application:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:38
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/acoChange.tpl:45
 msgid "Groupes disposant du droit :"
 msgstr "Groups with the right:"
 
@@ -10550,17 +10597,17 @@ msgstr "Modify the application (rights management module)"
 msgid "Nom de l'application :"
 msgstr "Name of the application:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:10
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:12
 msgid "Activation de la double authentification"
 msgstr "Enabling dual authentication"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:13
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:20
 msgid ""
 "La double identification limite les risques d'usurpation de votre compte."
 msgstr ""
 "The double identification limits the risks of usurpation of your account."
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:15
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:22
 msgid ""
 "Pour l'activer, vous devrez installer dans votre smartphone une application "
 "compatible avec l'identificationTOTP, par exemple FreeOTP+, Google "
@@ -10570,7 +10617,7 @@ msgstr ""
 "that is compatible with the identification TOTP, e.g. FreeOTP+, Google "
 "Authenticator, etc."
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:17
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:24
 msgid ""
 "Si vous devez travailler dans une pièce à accès restreint (laboratoire "
 "protégé), vous pouvez également utiliser un logiciel qui s'installe dans "
@@ -10584,7 +10631,7 @@ msgstr ""
 "keys from one computer to another, just remember to encrypt the information "
 "when you export it."
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:19
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:26
 msgid ""
 "Une fois l'application installée, scannez le QRCODE, puis tapez le code "
 "généré par l'application pour valider votre double identification."
@@ -10592,28 +10639,28 @@ msgstr ""
 "Once the application has been installed, scan the QRCODE, then enter the "
 "code generated by the application to validate your dual identification."
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:30
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:37
 msgid "Afficher le contenu du QRCODE pour une saisie manuelle"
 msgstr "Display the QRCODE content to manual entry"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:37
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:32
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:44
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:39
 msgid "Fournisseur"
 msgstr "Issuer"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:41
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:36
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:48
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:43
 msgid "Compte"
 msgstr "Account"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:45
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:40
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:52
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:47
 msgid "Jeton"
 msgstr "token"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:53
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:9
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:12
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/otpCreate.tpl:60
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:18
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:19
 msgid "Code généré par le logiciel TOTP :"
 msgstr "TOTP software generated code:"
 
@@ -10672,7 +10719,7 @@ msgstr "The password is too short. Minimum: "
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginChangePassword.tpl:53
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginChangePassword.tpl:136
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:19
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:190
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:197
 msgid "caractères"
 msgstr "characters"
 
@@ -10694,7 +10741,7 @@ msgid "Nouveau mot de passe :"
 msgstr "New Password:"
 
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginChangePassword.tpl:121
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:164
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:171
 msgid "Répétez le mot de passe :"
 msgstr "Repeat password:"
 
@@ -10710,111 +10757,111 @@ msgstr ""
 "It must include at least 3 different types of characters (lowercase, "
 "uppercase, number, punctuation and other symbols)"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:77
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:79
 msgid "Saisie/modification d'un compte"
 msgstr "Add / edit an account"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:89
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:96
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/login.tpl:26
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginMixed.tpl:41
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginAdmin.tpl:26
 msgid "Login :"
 msgstr "Login:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:95
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:102
 msgid "Nom de famille :"
 msgstr "Last name :"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:107
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:114
 msgid "Adresse e-mail :"
 msgstr "Email address:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:119
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:126
 msgid "Compte utilisé pour service web :"
 msgstr "Account used for web service:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:133
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:140
 msgid "Jeton d'identification du service web :"
 msgstr "Identification token of the web service:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:139
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:182
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:146
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:189
 msgid "Copier dans le presse-papier"
 msgstr "Copy to clipboard"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:141
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:230
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:148
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:237
 msgid "Réinitialiser..."
 msgstr "Reset ..."
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:148
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:155
 msgid ""
 "Le compte est verrouillé, le mot de passe n'a pas été changé après 3 "
 "connexions"
 msgstr ""
 "The account is blocked, the password was not changed after 3 connections"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:153
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:160
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/login.tpl:34
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginMixed.tpl:49
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginAdmin.tpl:34
 msgid "Mot de passe :"
 msgstr "Password:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:174
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:181
 msgid "Générez un mot de passe aléatoire"
 msgstr "Generate a random password"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:176
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:183
 msgid "Générez"
 msgstr "Generate"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:179
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:186
 msgid "Mot de passe généré"
 msgstr "Password generated"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:188
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:195
 msgid "Caractéristiques du mot de passe :"
 msgstr "Password characteristics:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:190
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:197
 msgid "Longueur minimale : "
 msgstr "Minimum length:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:191
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:198
 msgid "Au minimum 3 types de caractères différents parmi :"
 msgstr "At least 3 different types of characters among:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:193
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:200
 msgid "des minuscules"
 msgstr "lowercase characters"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:194
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:201
 msgid "des majuscules"
 msgstr "uppercase characters"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:195
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:202
 msgid "des chiffres"
 msgstr "numbers"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:196
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:203
 msgid "des caractères de ponctuation ou spéciaux"
 msgstr "punctuation or special characters"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:203
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:43
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:210
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:49
 msgid "Actif"
 msgstr "Active"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:220
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:227
 msgid "Essais de connexion infructueux et date du dernier essai :"
 msgstr "Unsuccessful connection attempts and date of last attempt :"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:2
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:5
 msgid "Vérification du compte avec la double authentification"
 msgstr "Account verification with dual authentication"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:4
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:13
 msgid ""
 "Pour vérifier votre identification, veuillez taper le code TOTP que vous "
 "avez configuré dans votre smartphone"
@@ -10822,11 +10869,11 @@ msgstr ""
 "To verify your identification, please enter the TOTP code that you have set "
 "up in your smartphone"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:16
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:25
 msgid "Faire confiance à ce navigateur :"
 msgstr "Trust this browser :"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:22
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totp.tpl:31
 msgid ""
 "En cochant cette case, vous désactiverez la demande du code TOTP pour ce "
 "navigateur, sauf pour accéder aux fonctions d'administration, le cas échéant"
@@ -10865,11 +10912,11 @@ msgstr "or:"
 msgid "Se connecter avec l'identification centralisée"
 msgstr "Log in withe the central identification"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:2
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:4
 msgid "Affichage de la clé TOTP"
 msgstr "Display the TOTP key"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:5
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/totpShowCode.tpl:12
 msgid ""
 "Ce module vous permet de visualiser les paramètres de votre clé TOTP, pour "
 "pouvoir configurer un autre appareil le cas échéant"
@@ -10881,39 +10928,39 @@ msgstr ""
 msgid "Connexion à partir d'un serveur d'identification tiers"
 msgstr "Logging in via a third-party authentication server"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:26
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:28
 msgid "Liste des logins déclarés dans la base de données"
 msgstr "List of logins declared in the database"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:30
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:37
 msgid "Nouveau login"
 msgstr "New login"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:41
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:47
 msgid "Nom - Prénom"
 msgstr "Last name - First name"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:42
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:48
 msgid "Adresse e-mail"
 msgstr "Email address"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:44
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:50
 msgid "Compte utilisé pour service web"
 msgstr "Account used for web service"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:45
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:51
 msgid "Mot de passe en attente de changement"
 msgstr "Password waiting to be change"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:46
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:52
 msgid "Nombre d'essais de connexion infructueux"
 msgstr "Number of unsuccessful connection attempts"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:47
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:53
 msgid "Heure du dernier essai infructueux"
 msgstr "Time of last unsuccessful attempt"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:61
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginliste.tpl:67
 msgid "Compte bloqué"
 msgstr "Account blocked"
 
@@ -11144,23 +11191,23 @@ msgstr "Do not reply to this e-mail, which is generated automatically"
 msgid "Pour tout problème :"
 msgstr "For any problem:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:3
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:4
 msgid "Liste des traces enregistrées dans la base de données (table log)"
 msgstr "List of logs recorded in the database (log table)"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:9
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:14
 msgid "Nom du module :"
 msgstr "Module name:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:20
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:25
 msgid "Login concerné :"
 msgstr "Related login:"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:53
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:58
 msgid "Module"
 msgstr "Module"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:56
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/logList.tpl:61
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/lastConnections.tpl:9
 msgid "Adresse IP"
 msgstr "IP address"
@@ -11173,13 +11220,16 @@ msgstr "Last connections recorded"
 msgid "Description de la requête"
 msgstr "Description of the request"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:2
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:4
 msgid "Paramètres pérennes de l'application"
 msgstr "List of long-term parameters of the application"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:10
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/dbparamListChange.tpl:17
 msgid "Paramètre"
 msgstr "Setting"
+
+#~ msgid "quantité"
+#~ msgstr "quantity"
 
 #~ msgid ""
 #~ "L'identification n'a pas abouti. Vérifiez votre login et votre mot de "

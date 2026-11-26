@@ -3,6 +3,8 @@
 namespace PPCI\Models;
 
 use Config\App;
+use PHPUnit\TextUI\Help;
+use Ppci\Libraries\HelpPpci;
 
 /**
  * @author Eric Quinton
@@ -16,6 +18,7 @@ class Menu
     public $menuList;
     public App $app;
     private $menuArray;
+    public HelpPpci $help;
 
     /**
      * Charge la classe avec les informations fournies
@@ -106,7 +109,14 @@ class Menu
                      * treatment of external doc
                      */
                     $url = $this->app->docroot . "/";
-                    $target = "_blank";
+                    $target = $this->app->doctarget;
+                    if (!isset($help)) {
+                        $help = new HelpPpci;
+                        $address = $help->get($attributes["module"]);
+                        if (!empty($address)) {
+                            $attributes["module"] = $address;
+                        }
+                    }
                 }
 
                 if (!isset($valeur["item"])) {
@@ -162,7 +172,6 @@ class Menu
             if (!$isfound && !empty($entry["item"])) {
                 foreach ($entry["item"] as $value) {
                     if ($value["@attributes"]["module"] == $moduleName) {
-                        //printA($entry["@attributes"]["module"]);
                         $isfound = true;
                         $submenu = "<h2>" .
                             '<a href="' . $entry["@attributes"]["module"] .

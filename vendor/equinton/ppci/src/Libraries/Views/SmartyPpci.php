@@ -215,14 +215,13 @@ class SmartyPpci
         $address = $this->helpPpci->get($key);
         if (!empty($address)) {
 
-            $link = '<a href="' . $this->app->docroot . "/" . $address . '" target="online-help">' .
+            $link = '<a href="' . $this->app->docroot . "/" . $address . '" target="'.$this->app->doctarget.'">' .
                 '<img src="display/images/framework/help.png" height="25">&nbsp;' .
                 _("Aide en ligne") .
                 '</a>';
             /**
              * var SmartyPpci
              */
-
             $this->htmlVars[] = $varname;
             $this->smarty->assign($varname, $link);
         }

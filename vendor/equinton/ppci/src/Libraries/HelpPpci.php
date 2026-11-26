@@ -15,9 +15,9 @@ class HelpPpci
     public $helps = [];
 
     function __construct() {
-        if (file_exists(APPPATH."Config/help.php")) {
+        if (file_exists(APPPATH."Config/Help.php")) {
             $help = $this;
-            require APPPATH."Config/help.php";
+            require APPPATH."Config/Help.php";
         }
     }
 

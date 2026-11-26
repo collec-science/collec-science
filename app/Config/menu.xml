@@ -108,10 +108,10 @@
 		<item module="backupDisplay" droits="admin" label="Backup" tooltip="Sauvegarde de la base de données" />
 	</item>
 
-	<item module="" isdoc="1" label="Documentation" tooltip="Documentations en ligne en français" language="fr">
-		<item module="gestion/pour-les-utilisateurs.html" label="Pour les utilisateurs" tooltip="La documentation pour les utilisateurs du logiciel" isdoc="1" language="fr" />
-		<item module ="gestion/pour-les-administrateurs-métiers.html" label="Pour les administrateurs fonctionnels" tooltip="Documentation pour les responsables de l'application" isdoc="1" language="fr" />
-		<item module ="administration/administration-technique.html" label="Administration technique" tooltip="Opérations d'administration" isdoc="1" language="fr" />
+	<item module="docindex" isdoc="1" label="Documentation" tooltip="Documentations en ligne en français" language="fr">
+		<item module="docusers" label="Pour les utilisateurs" tooltip="La documentation pour les utilisateurs du logiciel" isdoc="1" language="fr" />
+		<item module ="docworkusers" label="Pour les administrateurs fonctionnels" tooltip="Documentation pour les responsables de l'application" isdoc="1" language="fr" />
+		<item module ="docadminusers" label="Administration technique" tooltip="Opérations d'administration" isdoc="1" language="fr" />
 	</item>
 	<item module="documentation_en" label="Documentation" tooltip="Documentations en ligne en anglais" language="en">
 		<item module="echantillon_en" label="Échantillons" tooltip="Gestion des échantillons">

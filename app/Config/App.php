@@ -331,6 +331,7 @@ class App extends BaseConfig
      * root of the doc (url)
      */
     public $docroot = "https://collec-science.github.io/userdocs";
+    public $doctarget = "collec-science-online-help";
     /**
      * Enable direct print - 1 to enable it
      */

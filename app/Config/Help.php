@@ -44,6 +44,15 @@ $help->set("sampleList", _("gestion/la-liste-des-échantillons.html"));
 $help->set("sample", _("objets/les-échantillons.html"));
 $help->set("sampleBorrowing", _("gestion/prêter-un-ou-plusieurs-échantillons.html"));
 $help->set("sampleImportExternal", _("gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-un-logiciel-tiers.html"));
+/**
+ * Entries for menu
+ */
+$help->set("docusers", _("gestion/pour-les-utilisateurs.html"));
+$help->set("docworkusers", _("gestion/pour-les-administrateurs-métiers.html"));
+$help->set("docadminusers", _("administration/administration-technique.html"));
+$help->set("docindex","");
+
+
 /*
 $help->set("", _(""));
 $help->set("", _(""));

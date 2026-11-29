@@ -51,10 +51,10 @@ class ErrorLogs extends PpciLibrary
             /**
              * filter token information
              */
-            if  ($content != str_ireplace("token", "XX", $content) ) {
+            if  ($content != str_ireplace("token=", "XX", $content) ) {
                 $filtered = [];
                 foreach ($content as $line) {
-                    $pos = strpos($line, "token");
+                    $pos = strpos($line, "token=");
                     if ($pos) {
                         $line = substr($line, 0, $pos + 6) . "xxxx" . substr($line, $pos + 70);
                     }

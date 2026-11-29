@@ -16,6 +16,7 @@ Technique :
 - quelques anomalies dans les noms des variables de configurations ont été corrigées
 - le README a été mis à jour pour tenir compte des évolutions de l'environnement du logiciel (doc, statut de maintenance, etc.)
 - la gestion de l'appel aux pages de documentation (aide en ligne) a été repensé pour permettre l'ajout de documentation pour les fonctions génériques du moteur utilisé pour développer Collec-Science
+- un problème de sécurité a été corrigé dans la gestion des traces d'erreurs enregistrées dans le serveur
 
 Version v26.2.2 du 1/10/2026
 -----------------------------

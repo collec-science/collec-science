@@ -1,6 +1,7 @@
 News
 ====================
 Translated with DeepL.com (free version)
+
 Version v27.0.0 of 1/12/2026
 -----------------------------
 Bug fixes:
@@ -16,7 +17,8 @@ New features:
 Technical:
 - A few anomalies in the names of configuration variables have been corrected
 - The README has been updated to reflect changes to the software environment (documentation, maintenance status, etc.)
-- The way documentation pages (online help) are accessed has been redesigned to allow the addition of documentation for the generic functions of the engine used to develop Coll
+- The way documentation pages (online help) are accessed has been redesigned to allow the addition of documentation for the generic functions of the engine used to develop Collec-Science
+- A security issue has been fixed in the management of error logs stored on the server
 
 Version v26.2.2 of 1/10/2026
 -----------------------------

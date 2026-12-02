@@ -3,6 +3,7 @@
 		var options;
 		var type_init = "{if $data.container_type_id > 0}{$data.container_type_id}{else}0{/if}";
 		var type_movement = "{$data.movement_type_id}";
+		var isStart = true;
 		/*
 		 * Recherche du type a partir de la famille
 		 */
@@ -168,7 +169,7 @@
 												if (nb > 0) {
 													content += "<br>";
 												}
-												content += '<span class="nowrap">' + item.uid + " " + item.identifier + '</span>';
+												content += '<span role="button" tabindex="0" class="nowrap">' + item.uid + " " + item.identifier + '</span>';
 												nb++;
 											}
 										});
@@ -187,17 +188,19 @@
 				});
 		}
 		function isSlotFull() {
-			var uid = $("#container_uid").val();
+			var containerUid = $("#container_uid").val();
 			var line = $("#line_number").val();
 			var column = $("#column_number").val();
-			if (type_movement == 1 && uid > 0 && line > 0 && column > 0) {
+			var uid = $("#uid").val();
+			if (type_movement == 1 && containerUid > 0 && line > 0 && column > 0 && uid > 0) {
 
 				$.getJSON(
 					"containerIsSlotFull",
 					{
-						"uid": uid,
+						"container_uid": containerUid,
 						"line": line,
-						"column": column
+						"column": column,
+						"uid": uid
 					},
 					function (data) {
 						if (data != null) {
@@ -218,7 +221,11 @@
 			isSlotFull();
 		});
 		$(".slotFull").change(function () {
-			isSlotFull();
+			if (!isStart) {
+				isSlotFull();
+			} else {
+				isStart = false;
+			}
 		});
 	});
 

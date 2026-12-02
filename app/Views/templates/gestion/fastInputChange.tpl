@@ -6,16 +6,18 @@
 <script>
 	$(document).ready(function () {
 		$(".slotFull").change(function () {
-			var uid = $("#container_uid").val();
+			var container_uid = $("#container_uid").val();
 			var line = $("#line_number").val();
 			var column = $("#column_number").val();
-			if (uid > 0 && line > 0 && column > 0) {
+			var object_uid = $("#object_uid").val();
+			if (object_uid > 0 && line > 0 && column > 0 && container_uid > 0) {
 				$.getJSON(
 					"containerIsSlotFull",
 					{
-						"uid": uid,
+						"container_uid": container_uid,
 						"line": line,
-						"column": column
+						"column": column,
+						"uid": object_uid
 					},
 					function (data) {
 						if (data != null) {

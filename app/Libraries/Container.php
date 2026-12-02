@@ -146,6 +146,7 @@ class Container extends PpciLibrary
          * Recuperation des mouvements
          */
             $movement = new Movement();
+            test($this->id);
             $this->vue->set($movement->getAllMovements($this->id), "movements");
             /*
          * Recuperation des reservations
@@ -676,8 +677,8 @@ class Container extends PpciLibrary
          * @var AjaxView
          */
         $this->vue = service("AjaxView");
-        if (!empty($_REQUEST["uid"]) && !empty($_REQUEST["line"]) && !empty($_REQUEST["column"])) {
-            $this->vue->set(["isFull" => $this->dataclass->isSlotFull($_REQUEST["uid"], $_REQUEST["line"], $_REQUEST["column"])]);
+        if (!empty($_REQUEST["container_uid"]) && !empty($_REQUEST["line"]) && !empty($_REQUEST["column"])) {
+            $this->vue->set(["isFull" => $this->dataclass->isSlotFull($_REQUEST["container_uid"], $_REQUEST["line"], $_REQUEST["column"], $_REQUEST["uid"])]);
         } else {
             $this->vue->set(["isFull" => 0]);
         }

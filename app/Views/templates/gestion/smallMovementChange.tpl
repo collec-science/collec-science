@@ -6,6 +6,7 @@
 		var timer;
 		var timer_duration = 500;
 		var db = "{$db}";
+		var isStart = true;
 
 		$("#cam-qr-result").change(function () {
 			var value = $(this).val();
@@ -33,6 +34,40 @@
 				search("objectGetDetail", "container_uid", val, 1);
 			}
 		}
+		function isSlotFull() {
+			var container_uid = $("#container_uid").val();
+			var line = $("#line_number").val();
+			var column = $("#column_number").val();
+			var object_uid = $("#object_uid").val();
+			if (object_uid > 0 && line > 0 && column > 0 && container_uid > 0) {
+				$.getJSON(
+					"containerIsSlotFull",
+					{
+						"container_uid": container_uid,
+						"line": line,
+						"column": column,
+						"uid": object_uid
+					},
+					function (data) {
+						if (data != null) {
+							var res = data["isFull"];
+							if (res == 1) {
+								setMessage(false, "{t}Cet emplacement dans le contenant est plein !{/t}");
+							} else {
+								setMessage(true, "{t}Emplacement disponible{/t}");
+							}
+						}
+					}
+				);
+			}
+		}
+		$(".slotFull").change(function () {
+			if (!isStart) {
+				isSlotFull();
+			} else {
+				isStart = false;
+			}
+		});
 		$("#container_search").on('keyup change', function () {
 			clearTimeout(timer);
 			timer = setTimeout(container_search, timer_duration);
@@ -227,19 +262,24 @@
 		function setMessage(isOk, message = "") {
 			var mess = document.getElementById("resultMessage");
 			if (isOk) {
-				mess.innerHTML = "{t}Mouvement créé{/t}";
+				if (message.length == 0) {
+					message = "{t}Mouvement créé{/t}";
+				}
+				mess.innerHTML = message;
 				mess.classList.add("message");
 				mess.classList.remove("messageError");
-				$("#object_search").val("");
-				$("#object_uid").val("");
-				$("#position_stock").empty();
-				$("#object_search").focus();
 			} else {
 				mess.innerHTML = message;
 				mess.classList.remove("message");
 				mess.classList.add("messageError");
 			}
 
+		}
+		function reset() {
+			$("#object_search").val("");
+				$("#object_uid").val("");
+				$("#position_stock").empty();
+				$("#object_search").focus();
 		}
 		function write() {
 			$.ajax({
@@ -257,6 +297,7 @@
 					var result = JSON.parse(res);
 					if (result.error_code == 200) {
 						setMessage(true);
+						reset();
 
 					} else {
 						setMessage(false, result.error_message);
@@ -333,16 +374,16 @@
 				<button id="clear_container_search" class="btn btn-block btn-info " type="button">{t}Effacer{/t}</button>
 			</div>
 			<div class="col-xs-12 col-12">
-				<select id="container_uid" name="container_uid" class="form-select ">
+				<select id="container_uid" name="container_uid" class="form-select slotFull">
 				</select>
 			</div>
 			<div class="col-2 ">{t}Colonne :{/t}</div>
 			<div class="col-4 ">
-				<input id="column_number" name="column_number" value="1" class="form-control ">
+				<input id="column_number" name="column_number" value="1" class="form-control slotFull">
 			</div>
 			<div class="col-2 ">{t}Ligne:{/t}</div>
 			<div class="col-4">
-				<input id="line_number" name="line_number" value="1" class="form-control ">
+				<input id="line_number" name="line_number" value="1" class="form-control slotFull">
 			</div>
 		</div>
 

@@ -39,7 +39,7 @@ class Movement extends PpciModel
     private $order = " order by movement_date desc";
 
     private $where = " where s.uid = :uid:";
-    public object $object;
+    public ObjectClass $object;
     public Borrowing $borrowing;
     public Container $container;
     public Log $log;
@@ -145,8 +145,8 @@ class Movement extends PpciModel
     function getAllMovements(int $uid, $withDetail = true)
     {
         if ($uid > 0) {
-            
-            $res = $this->getListeParamAsPrepared($this->sql . $this->where . $this->order, ["uid" => $uid]);
+            $where = " where m.uid = :uid:";
+            $res = $this->getListeParamAsPrepared($this->sql . $where . $this->order, ["uid" => $uid]);
             if (!$withDetail) {
                 foreach ($res as $k => $v) {
                     $res[$k]["parent_uid"] = "";
@@ -203,6 +203,12 @@ class Movement extends PpciModel
             }
         }
         if ($type == 1) {
+            if (strlen($column_number) == 0) {
+                $column_number = 1;
+            }
+            if (strlen($line_number) == 0) {
+                $line_number = 1;
+            }
             /**
              * Verify if there is a risk of cyclic (a container contains a container which contains the first)
              */
@@ -214,6 +220,31 @@ class Movement extends PpciModel
              */
             if (!isset($this->container)) {
                 $this->container = new Container;
+            }
+            /**
+             * Verify if the number of line or column is possible
+             */
+            if ($column_number > 1 || $line_number > 1) {
+                if (! $this->container->verifyLineColumn($container_uid, $line_number, $column_number)) {
+                    throw new PpciException((_("L'emplacement n'existe pas dans le contenant")));
+                }
+            }
+            /**
+             * Verify if the slot is not full
+             */
+            if ($this->container->isSlotFull($container_uid, $line_number, $column_number, $uid)) {
+                if (!isset($this->object)) {
+                    $this->object = new ObjectClass;
+                }
+                $object = $this->object->read($uid);
+                throw new PpciException(sprintf(
+                    _("L'emplacement en ligne %1s, colonne %2s du contenant UID n° %3s est plein, l'objet %4s - %5s ne pourra pas être rangé ici"),
+                    $line_number,
+                    $column_number,
+                    $container_uid,
+                    $uid,
+                    $object["identifier"]
+                ));
             }
             $container_id = $this->container->getIdFromUid($container_uid);
             if ($container_id > 0) {
@@ -233,12 +264,6 @@ class Movement extends PpciModel
         }
         if (!empty($comment)) {
             $data["movement_comment"] = $comment;
-        }
-        if (strlen($column_number) == 0) {
-            $column_number = 1;
-        }
-        if (strlen($line_number) == 0) {
-            $line_number = 1;
         }
         $data["column_number"] = $column_number;
         $data["line_number"] = $line_number;

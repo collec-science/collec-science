@@ -35,6 +35,7 @@ class Log extends PpciController
             $vue->set($log->search($_POST), "logs");
         }
         $vue->set("ppci/logList.tpl", "corps");
+        $vue->help("log");
         return $vue->send();
     }
 }

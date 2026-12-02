@@ -1,6 +1,11 @@
 <div class="container">
-    <div class="row">
-        <h2>{t}Contenu du fichier {/t}{$filename}</h2>
+    <div class="row align-items-center">
+        <div class="col-auto">
+          <h2>{t}Contenu du fichier {/t}{$filename}</h2>  
+        </div>
+        <div class="col-auto">
+            {$help}
+        </div>
     </div>
 
     <div class="row">

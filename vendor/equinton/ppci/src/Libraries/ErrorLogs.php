@@ -64,6 +64,7 @@ class ErrorLogs extends PpciLibrary
             }
             $vue->set($content, "logs");
             $vue->set("ppci/utils/logerrordisplay.tpl", "corps");
+            $vue->help("errorlog");
             return $vue->send();
         } else {
             throw new PpciException(_("Le fichier demandé n'existe pas"), true);
@@ -91,6 +92,7 @@ class ErrorLogs extends PpciLibrary
         }
         $vue->set($files, "logfiles");
         $vue->set("ppci/utils/logerrorlist.tpl", "corps");
+        $vue->help("errorlog");
         return $vue->send();
     }
     function purgeLogs(int $duration = 365)

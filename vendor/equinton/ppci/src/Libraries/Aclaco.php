@@ -25,7 +25,7 @@ class Aclaco extends PpciLibrary
         $aclAco = new \Ppci\Models\Aclaco();
         $vue->set($aclAco->getListFromParent($this->id, 3), "dataAco");
         $this->appConfig->GACL_disable_new_right == 1 ? $vue->set(0, "newRightEnabled") : $vue->set(1, "newRightEnabled");
-        $this->help("aco");
+        $vue->help("aco");
         return $vue->send();
     }
     function change()
@@ -37,7 +37,7 @@ class Aclaco extends PpciLibrary
 		$aclgroup = new Aclgroup();
 		$vue->set($aclgroup->getGroupsFromAco($this->id), "groupes");
         $this->appConfig->GACL_disable_new_right == 1 ? $vue->set(0, "newRightEnabled") : $vue->set(1, "newRightEnabled");
-        $this->help("aco");
+        $vue->help("aco");
         return $vue->send();
     }
     function write()

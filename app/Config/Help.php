@@ -9,12 +9,12 @@ use Ppci\Libraries\HelpPpci;
  */ 
 $help->set("totp", _("identification/la-double-authentification.html"));
 $help->set("groups", _("droits/les-groupes-d'utilisateurs.html"));
-$help->set("login", _(""));
-$help->set("aco", _(""));
-$help->set("acllogin", _(""));
+$help->set("login", _("administration/les-logins-gérés-dans-la-base-de-données.html"));
+$help->set("aco", _("administration/mécanismes-mis-en-place-pour-gérer-les-droits-des-utilisateurs.html"));
+$help->set("acllogin", _("administration/les-logins-des-utilisateurs.html"));
 $help->set("dbparam", _("administration/les-paramètres-généraux-de-l'application.html"));
-$help->set("log", _(""));
-$help->set("errorLog", _(""));
+$help->set("log", _("administration/les-traces-enregistrées-dans-la-base-de-données.html"));
+$help->set("errorlog", _("administration/les-erreurs-enregistrées-dans-des-fichiers.html"));
 $help->set("backup", _("maintain/sauvegarder-la-base-de-données-avant-une-grosse-opération.html"));
 
 /**

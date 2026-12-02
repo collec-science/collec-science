@@ -18,6 +18,7 @@ class Aclappli extends PpciLibrary
         $vue = service("Smarty");
         $vue->set($this->dataclass->getListe(2), "data");
         $vue->set("ppci/droits/appliList.tpl", "corps");
+        $vue->help("aco");
         return $vue->send();
     }
     function display()

@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "Your database is already in version 26.2"
+psql $ADDRESS -f "$ROOT/col_alter_26.2-27.0.sql"

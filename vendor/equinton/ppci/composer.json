@@ -1,7 +1,7 @@
 {
     "name": "equinton/ppci",
     "description": "PrototypePHP to CodeIgniter",
-    "version":"v2.0.4",
+    "version":"v2.0.5",
     "type": "library",
     "license": "BSD-3-Clause",
     "autoload": {
@@ -19,7 +19,7 @@
         "issues": "https://github.com/equinton/ppci/issues"
     },
     "require": {
-		"php": "^8.1",
+		"php": "^8.3",
         "jumbojett/openid-connect-php": "^1.0",
         "smarty/smarty": "^4.0",
         "smarty-gettext/smarty-gettext": "^1.7",

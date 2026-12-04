@@ -14,7 +14,7 @@ $help->set("aco", _(""));
 $help->set("acllogin", _(""));
 $help->set("dbparam", _(""));
 $help->set("log", _(""));
-$help->set("errorLog", _(""));
+$help->set("errorlog", _(""));
 $help->set("backup", _(""));
 /*
 $help->set("", _(""));

@@ -5,6 +5,7 @@ Version v27.0.0 du 1/12/2026
 Corrections de bugs :
 - lors de l'importation de contenants, il était possible de créer des doublons alors que le paramètre d'unicité avait été positionné
 - la documentation en anglais n'était plus disponible
+- lors de la création des mouvements, il n'est plus possible de rentrer un objet si l'emplacement est plein (ligne, colonne), et le programme vérifie que le numéro de colonne ou de ligne existe bien
 
 Nouveautés :
 - il est possible d'inhiber l'information sur le stockage des échantillons pour les utilisateurs non autorisés, c'est à dire ceux qui ne disposent pas de droits sur la collection

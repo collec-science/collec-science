@@ -226,7 +226,7 @@
 								var content = '<table class="table table-bordered"><tr><th class="center">{t}Ligne/colonne{/t}</th>';
 								for (var col = 1; col <= columnNumber; col++) {
 									content += '<th class="center">';
-									if (column_in_char == 1) {
+									if (column_in_char == 't') {
 										content += String.fromCharCode(cl + 64);
 									} else {
 										content += cl;
@@ -238,7 +238,7 @@
 								var nb = 0;
 								lines.forEach(function (line) {
 									content += '<tr><td class="center"><b>';
-									if (line_in_char == 1) {
+									if (line_in_char == 't') {
 										content += String.fromCharCode(ln + 64);
 									} else {
 										content += ln;

@@ -19,7 +19,7 @@
             <th class="center">{t}Ligne/colonne{/t}</th>
             {for $col=1 to $nbcolonnes}
                 <th class="center">
-                    {if $column_in_char == 1}
+                    {if $column_in_char == 't'}
                         {chr(64 + $cl)}
                     {else}
                         {$cl}
@@ -32,7 +32,7 @@
             <tr>
                 <td class="center">
                     <b>
-                        {if $line_in_char == 1}
+                        {if $line_in_char == 't'}
                             {chr(64 + $ln)}
                         {else}
                             {$ln}

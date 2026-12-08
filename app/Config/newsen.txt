@@ -8,6 +8,7 @@ Bug fixes:
 - when importing containers, it was possible to create duplicates even though the uniqueness setting had been enabled
 - the English documentation was no longer available
 - when creating movements, it is no longer possible to enter an item if the location is full (row, column), and the programme checks that the column or row number actually exists
+- in object grids, the display of row or column numbers as letters was no longer working
 
 New features:
 - It is now possible to hide sample storage information from unauthorised users, i.e. those without access rights to the collection

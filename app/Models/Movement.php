@@ -6,14 +6,6 @@ use Ppci\Libraries\PpciException;
 use Ppci\Models\Log;
 use Ppci\Models\PpciModel;
 
-/**
- * Created : 2 juin 2016
- * Creator : quinton
- * Encoding : UTF-8
- * Copyright 2016 - All rights reserved
- */
-
-
 class Movement extends PpciModel
 {
 
@@ -23,6 +15,8 @@ class Movement extends PpciModel
 					o.identifier, o.uid as parent_uid, o.identifier as parent_identifier,
 					container_type_id, container_type_name,
 					movement_reason_id, movement_reason_name,
+                    case when line_in_char = true then chr(line_number + 64) else line_number::text end as line,
+                    case when column_in_char = true then chr(column_number + 64) else column_number::text end as column,
                     column_number, line_number,
                     col.collection_id, container_showable
 					from movement m
@@ -328,6 +322,8 @@ class Movement extends PpciModel
         $sql = "SELECT s.login, s.uid, o.identifier, movement_date, movement_type_id, movement_type_name, storage_location, line_number, column_number, movement_comment,
         case when sample_type_name is not null then sample_type_name else container_type_name end as type_name,
         case when sample_type_name is not null then 'sample' else 'container' end as object_type_name,
+        case when line_in_char = true then chr(line_number + 64) else line_number::text end as line,
+        case when column_in_char = true then chr(column_number + 64) else column_number::text end as column,
         co.identifier as container_identifier, co.uid as container_uid
         from movement s
         join object o on (o.uid = s.uid)

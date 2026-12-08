@@ -76,7 +76,7 @@
 			var container_uid = $("#container_uid").val();
 			if (uid == container_uid) {
 				event.preventDefault();
-				alert("{t}L'UID de l'objet et du contenant sont identiques : vous ne pouvez pas déplacer un objet dans lui même{/t}");
+				alert("{t}L objet et le contenant sont identiques : vous ne pouvez pas déplacer un objet dans lui même{/t}");
 			}
 		});
 		/*
@@ -136,7 +136,7 @@
 							var content = '<table class="table table-bordered"><tr><th class="center">{t}Ligne/colonne{/t}</th>';
 							for (var col = 1; col <= columnNumber; col++) {
 								content += '<th class="center"><b>';
-								if (column_in_char == 1) {
+								if (column_in_char == 't') {
 									content += String.fromCharCode(cl + 64);
 								} else {
 									content += cl;
@@ -149,7 +149,7 @@
 							var currentLine = realln;
 							lines.forEach(function (line) {
 								content += '<tr><td><b>';
-								if (line_in_char == 1) {
+								if (line_in_char == 't') {
 									content += String.fromCharCode(ln + 64);
 								} else {
 									content += ln;

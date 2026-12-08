@@ -1,4 +1,4 @@
-<div class="container">
+<div class="container-fluid">
     <div class="row">
         <div class="col-auto">
             <h2>{t}Liste des mouvements{/t}</h2>
@@ -79,7 +79,8 @@
                             {if strlen($row.storage_location) > 0}
                             {$row.storage_location}&nbsp;
                             {/if}
-                            C{$row.column_number}L{$row.line_number}
+                            {if strlen($row.column_number) > 0}{t}colonne :{/t} {$row.column}{/if}
+                            {if strlen($row.line_number) > 0}{t}ligne :{/t} {$row.line}{/if}
                             {/if}
                         </td>
                         <td>{$row.movement_reason_name}</td>

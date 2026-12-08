@@ -34,8 +34,8 @@
 			<td>
 				{if $movements[lst].movement_type_id == 1}
 				{$movements[lst].storage_location}
-				{if strlen($movements[lst].column_number) > 0}C{$movements[lst].column_number}{/if}
-				{if strlen($movements[lst].line_number) > 0}L{$movements[lst].line_number}{/if}
+				{if strlen($movements[lst].column_number) > 0}{t}colonne :{/t} {$movements[lst].column}{/if}
+				{if strlen($movements[lst].line_number) > 0}{t}ligne :{/t} {$movements[lst].line}{/if}
 				{/if}
 			</td>
 			<td>

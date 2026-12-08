@@ -146,7 +146,6 @@ class Container extends PpciLibrary
          * Recuperation des mouvements
          */
             $movement = new Movement();
-            test($this->id);
             $this->vue->set($movement->getAllMovements($this->id), "movements");
             /*
          * Recuperation des reservations

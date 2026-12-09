@@ -191,7 +191,7 @@ class App extends BaseConfig
      *
      * @var string
      */
-    public string $versionDate = "04/12/2026";
+    public string $versionDate = "09/12/2026";
     /**
      * Number of the database version
      *

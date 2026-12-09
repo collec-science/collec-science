@@ -283,7 +283,7 @@ COMMENT ON COLUMN col.dbversion.dbversion_number IS E'Number of the version';
 COMMENT ON COLUMN col.dbversion.dbversion_date IS E'Date of the version';
 -- ddl-end --
 
-INSERT INTO col.dbversion (dbversion_number, dbversion_date) VALUES (E'27.0', E'2026-10-01');
+INSERT INTO col.dbversion (dbversion_number, dbversion_date) VALUES (E'27.0', E'2026-12-09');
 -- ddl-end --
 
 -- object: col.document_document_id_seq | type: SEQUENCE --

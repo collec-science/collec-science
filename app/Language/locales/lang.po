@@ -1,6 +1,3 @@
-#: ../../../app/Config/Help.php:12 ../../../app/Config/Help.php:13
-#: ../../../app/Config/Help.php:14 ../../../app/Config/Help.php:16
-#: ../../../app/Config/Help.php:17
 #: ../../../vendor/equinton/ppci/install/app/Config/help.php:10
 #: ../../../vendor/equinton/ppci/install/app/Config/help.php:11
 #: ../../../vendor/equinton/ppci/install/app/Config/help.php:12
@@ -14,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 16:10+0100\n"
+"POT-Creation-Date: 2026-12-09 10:19+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -96,7 +93,7 @@ msgstr "Creating movements in the stock"
 
 #. (itstool) path: item/item@label
 #: ../../Config/menu.xml:16
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:114
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:122
 #: ../../../app/Views/templates/main.tpl:67
 msgid "Entrer ou déplacer dans un contenant"
 msgstr "Store or move into container"
@@ -1361,8 +1358,8 @@ msgid "impossible d'enregistrer la pièce jointe"
 msgstr "Unable to save the attachment"
 
 #: ../../../app/Libraries/Protocol.php:77
-#: ../../../app/Libraries/Movement.php:116
-#: ../../../app/Libraries/Movement.php:145
+#: ../../../app/Libraries/Movement.php:127
+#: ../../../app/Libraries/Movement.php:156
 #: ../../../vendor/equinton/ppci/src/Libraries/PpciLibrary.php:62
 #: ../../../vendor/equinton/ppci/src/Libraries/Dbparam.php:23
 msgid "Enregistrement effectué"
@@ -2181,21 +2178,21 @@ msgstr "Movement generated"
 msgid "Erreur lors de la génération du mouvement"
 msgstr "Error while generating movements"
 
-#: ../../../app/Libraries/Movement.php:148
-#: ../../../app/Libraries/Movement.php:257
+#: ../../../app/Libraries/Movement.php:159
+#: ../../../app/Libraries/Movement.php:279
 msgid "Impossible d'enregistrer le mouvement"
 msgstr "Unable to save the movement"
 
-#: ../../../app/Libraries/Movement.php:198
+#: ../../../app/Libraries/Movement.php:209
 #, php-format
 msgid "%d mouvement(s) généré(s)"
 msgstr "%d generated movement(s)"
 
-#: ../../../app/Libraries/Movement.php:201
+#: ../../../app/Libraries/Movement.php:212
 msgid "Erreur lors de la génération des mouvements"
 msgstr "Error while generating movements"
 
-#: ../../../app/Libraries/Movement.php:254
+#: ../../../app/Libraries/Movement.php:276
 msgid "Mouvement enregistré"
 msgstr "Movement saved"
 
@@ -2783,12 +2780,12 @@ msgstr "The file cannot be read"
 msgid "La collection n'est pas paramétrée pour accepter des fichiers externes"
 msgstr "The collection is not parameterized to accept external files"
 
-#: ../../../app/Models/Movement.php:183
+#: ../../../app/Models/Movement.php:179
 #, php-format
 msgid "L'UID n'est pas numérique (%s). "
 msgstr "UID is not numeric (%s). "
 
-#: ../../../app/Models/Movement.php:186
+#: ../../../app/Models/Movement.php:182
 msgid ""
 "Création du mouvement impossible : le numéro de l'objet est égal au numéro "
 "du contenant. "
@@ -2796,29 +2793,42 @@ msgstr ""
 "Creation of the movement impossible: the object number is equal to the "
 "container number. "
 
-#: ../../../app/Models/Movement.php:193
+#: ../../../app/Models/Movement.php:189
 msgid "Le type de mouvement n'est pas correct. "
 msgstr "The movement type is not correct. "
 
-#: ../../../app/Models/Movement.php:196
+#: ../../../app/Models/Movement.php:192
 msgid "L'UID du contenant n'est pas numérique. "
 msgstr "The UID of the container is not numeric. "
 
-#: ../../../app/Models/Movement.php:202
+#: ../../../app/Models/Movement.php:198
 msgid "Le login de l'utilisateur n'est pas connu."
 msgstr "The login of the user is not known."
 
-#: ../../../app/Models/Movement.php:210
+#: ../../../app/Models/Movement.php:218
 msgid "Le contenant à ranger contient le contenant qui doit le contenir"
 msgstr ""
 "The storage container contains the container that is supposed to hold it"
 
-#: ../../../app/Models/Movement.php:222
+#: ../../../app/Models/Movement.php:231
+msgid "L'emplacement n'existe pas dans le contenant"
+msgstr "The location chosen in the %s container do not exists"
+
+#: ../../../app/Models/Movement.php:243
+#, php-format
+msgid ""
+"L'emplacement en ligne %1s, colonne %2s du contenant UID n° %3s est plein, "
+"l'objet %4s - %5s ne pourra pas être rangé ici"
+msgstr ""
+"The online slot %1s, column %2s of container UID %3s is full; the item %4s – "
+"%5s cannot be stored here"
+
+#: ../../../app/Models/Movement.php:255
 #, php-format
 msgid "Pas de contenant correspondant à l'UID %s. "
 msgstr "No container matching to UID %s. "
 
-#: ../../../app/Models/Movement.php:342
+#: ../../../app/Models/Movement.php:371
 #, php-format
 msgid "La suppression des mouvements associés au container %s a échoué"
 msgstr "The deletion of associated movements with the container %s failed"
@@ -2848,8 +2858,32 @@ msgstr ""
 msgid "droits/les-groupes-d'utilisateurs.html"
 msgstr ""
 
+#: ../../../app/Config/Help.php:12
+#, fuzzy
+msgid "administration/les-logins-gérés-dans-la-base-de-données.html"
+msgstr "List of logins declared in the database"
+
+#: ../../../app/Config/Help.php:13
+msgid ""
+"administration/mécanismes-mis-en-place-pour-gérer-les-droits-des-"
+"utilisateurs.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:14
+msgid "administration/les-logins-des-utilisateurs.html"
+msgstr ""
+
 #: ../../../app/Config/Help.php:15
 msgid "administration/les-paramètres-généraux-de-l'application.html"
+msgstr ""
+
+#: ../../../app/Config/Help.php:16
+#, fuzzy
+msgid "administration/les-traces-enregistrées-dans-la-base-de-données.html"
+msgstr "List of logs recorded in the database (log table)"
+
+#: ../../../app/Config/Help.php:17
+msgid "administration/les-erreurs-enregistrées-dans-des-fichiers.html"
 msgstr ""
 
 #: ../../../app/Config/Help.php:18
@@ -3160,7 +3194,7 @@ msgstr "The folder containing the error files is not accessible"
 msgid "Aucun fichier de log n'a été trouvé"
 msgstr "No log file was found"
 
-#: ../../../vendor/equinton/ppci/src/Libraries/ErrorLogs.php:53
+#: ../../../vendor/equinton/ppci/src/Libraries/ErrorLogs.php:70
 msgid "Le fichier demandé n'existe pas"
 msgstr "The requested file does not exist"
 
@@ -3790,9 +3824,9 @@ msgstr "Events:"
 #: ../../../app/Views/templates/gestion/containerSearchTab.tpl:246
 #: ../../../app/Views/templates/gestion/containerSearchTab.tpl:259
 #: ../../../app/Views/templates/gestion/containerSearchTab.tpl:274
-#: ../../../app/Views/templates/gestion/movementChange.tpl:14
-#: ../../../app/Views/templates/gestion/movementChange.tpl:269
-#: ../../../app/Views/templates/gestion/movementChange.tpl:323
+#: ../../../app/Views/templates/gestion/movementChange.tpl:15
+#: ../../../app/Views/templates/gestion/movementChange.tpl:276
+#: ../../../app/Views/templates/gestion/movementChange.tpl:330
 #: ../../../app/Views/templates/odk/odkChange.tpl:71
 #: ../../../app/Views/templates/param/samplingPlaceList.tpl:83
 #: ../../../app/Views/templates/param/containerTypeChange.tpl:148
@@ -4132,7 +4166,7 @@ msgstr "Event type:"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:975
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1186
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:186
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:194
 #: ../../../app/Views/templates/gestion/bookingChange.tpl:105
 #: ../../../app/Views/templates/gestion/eventDisplay.tpl:45
 #: ../../../app/Views/templates/gestion/containerChange.tpl:276
@@ -4145,7 +4179,7 @@ msgstr "Event type:"
 #: ../../../app/Views/templates/gestion/sampleDetail.tpl:224
 #: ../../../app/Views/templates/gestion/containerDisplay.tpl:450
 #: ../../../app/Views/templates/gestion/eventChange.tpl:84
-#: ../../../app/Views/templates/gestion/movementChange.tpl:334
+#: ../../../app/Views/templates/gestion/movementChange.tpl:341
 #: ../../../app/Views/templates/gestion/eventSearchList.tpl:454
 #: ../../../app/Views/templates/param/printerChange.tpl:38
 msgid "Commentaire :"
@@ -4186,22 +4220,23 @@ msgid "Sortir de la corbeille"
 msgstr "Remove from bin"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1045
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:24
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:32
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:55
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:670
-#: ../../../app/Views/templates/gestion/movementChange.tpl:206
+#: ../../../app/Views/templates/gestion/movementChange.tpl:209
 msgid "Cet emplacement dans le contenant est plein !"
 msgstr "This slot in the container is full!"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1057
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:123
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:131
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:681
-#: ../../../app/Views/templates/gestion/movementChange.tpl:260
+#: ../../../app/Views/templates/gestion/movementChange.tpl:267
 msgid "UID du contenant :"
 msgstr "UID of the container:"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1064
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:687
-#: ../../../app/Views/templates/gestion/movementChange.tpl:266
+#: ../../../app/Views/templates/gestion/movementChange.tpl:273
 msgid "ou recherchez :"
 msgstr "or search:"
 
@@ -4211,40 +4246,40 @@ msgid "Sélectionnez la famille..."
 msgstr "Select family..."
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1084
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:157
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:165
 #: ../../../app/Views/templates/gestion/containerChange.tpl:311
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:707
-#: ../../../app/Views/templates/gestion/movementChange.tpl:297
+#: ../../../app/Views/templates/gestion/movementChange.tpl:304
 msgid "Emplacement dans le contenant (format libre) :"
 msgstr "Location in the container (free format):"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1091
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:163
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:171
 #: ../../../app/Views/templates/gestion/containerChange.tpl:318
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:714
-#: ../../../app/Views/templates/gestion/movementChange.tpl:304
+#: ../../../app/Views/templates/gestion/movementChange.tpl:311
 msgid "N° de ligne :"
 msgstr "Line number:"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1093
 #: ../../../app/Views/templates/gestion/containerChange.tpl:320
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:716
-#: ../../../app/Views/templates/gestion/movementChange.tpl:306
+#: ../../../app/Views/templates/gestion/movementChange.tpl:313
 msgid "N° de la ligne de rangement dans le contenant"
 msgstr "# of the storage line in the container"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1097
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:169
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:177
 #: ../../../app/Views/templates/gestion/containerChange.tpl:324
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:720
-#: ../../../app/Views/templates/gestion/movementChange.tpl:310
+#: ../../../app/Views/templates/gestion/movementChange.tpl:317
 msgid "N° de colonne :"
 msgstr "Column number:"
 
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1099
 #: ../../../app/Views/templates/gestion/containerChange.tpl:326
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:722
-#: ../../../app/Views/templates/gestion/movementChange.tpl:312
+#: ../../../app/Views/templates/gestion/movementChange.tpl:319
 msgid "N° de la colonne de rangement dans le contenant"
 msgstr "# of the storage column in the container"
 
@@ -4266,7 +4301,7 @@ msgstr "New campaign:"
 #: ../../../app/Views/templates/gestion/sampleListDetail.tpl:1170
 #: ../../../app/Views/templates/gestion/movementBatchConfirm.tpl:19
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:59
-#: ../../../app/Views/templates/gestion/movementChange.tpl:320
+#: ../../../app/Views/templates/gestion/movementChange.tpl:327
 msgid "Motif du déstockage :"
 msgstr "Reason for removing:"
 
@@ -4356,35 +4391,35 @@ msgstr "Run"
 
 #: ../../../app/Views/templates/gestion/containerDisplayOccupation.tpl:19
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:226
-#: ../../../app/Views/templates/gestion/movementChange.tpl:135
+#: ../../../app/Views/templates/gestion/movementChange.tpl:136
 msgid "Ligne/colonne"
 msgstr "Row / column"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:129
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:147
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:137
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:155
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:42
 msgid "Chercher..."
 msgstr "Search"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:141
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:149
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:37
 msgid "UID de l'objet :"
 msgstr "UID of the object:"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:165
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:173
 msgid "N° de la ligne de rangement dans le container"
 msgstr "# of the storage line in the container"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:171
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:179
 msgid "N° de la colonne de rangement dans le container"
 msgstr "# of the storage column in the container"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:179
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:187
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:53
 msgid "Date/heure :"
 msgstr "Date/time:"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:192
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:200
 #: ../../../app/Views/templates/gestion/objectIdentifierChange.tpl:49
 #: ../../../app/Views/templates/gestion/movementBatchRead.tpl:35
 #: ../../../app/Views/templates/gestion/bookingChange.tpl:111
@@ -4396,7 +4431,7 @@ msgstr "Date/time:"
 #: ../../../app/Views/templates/gestion/borrowingChange.tpl:85
 #: ../../../app/Views/templates/gestion/subsampleChange.tpl:277
 #: ../../../app/Views/templates/gestion/eventChange.tpl:90
-#: ../../../app/Views/templates/gestion/movementChange.tpl:347
+#: ../../../app/Views/templates/gestion/movementChange.tpl:354
 #: ../../../app/Views/templates/gestion/containerImport.tpl:39
 #: ../../../app/Views/templates/odk/odkChange.tpl:107
 #: ../../../app/Views/templates/odk/odkSampleList.tpl:115
@@ -4437,45 +4472,45 @@ msgstr "Date/time:"
 msgid "Donnée obligatoire"
 msgstr "Mandatory data"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:197
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:205
 msgid "Entrer ou déplacer dans le contenant"
 msgstr "Store or move into container"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:210
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:218
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:93
 msgid "Lecture optique par douchette"
 msgstr "Scan with the barcode scanner"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:215
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:244
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:223
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:252
 msgid "Lecture de l'objet à entrer ou déplacer"
 msgstr "Scan the object to store or move"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:220
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:241
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:384
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:228
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:249
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:425
 msgid "Lecture du contenant"
 msgstr "Scan the container"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:225
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:233
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:96
 msgid "Valeur lue :"
 msgstr "Read value:"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:227
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:235
 #: ../../../app/Views/templates/gestion/sampleChangeTab.tpl:649
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:98
 msgid "Placez le curseur dans cette zone et scannez l'étiquette"
 msgstr "Place the cursor in this area and scan the label"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:237
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:370
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:245
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:411
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:107
 msgid "Lecture par la caméra"
 msgstr "Camera reading"
 
-#: ../../../app/Views/templates/gestion/fastInputChange.tpl:247
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:391
+#: ../../../app/Views/templates/gestion/fastInputChange.tpl:255
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:432
 #: ../../../app/Views/templates/gestion/fastOutputChange.tpl:115
 msgid "Arrêter la lecture"
 msgstr "Stop scanning"
@@ -4531,7 +4566,7 @@ msgstr "Create / Edit an identifier"
 #: ../../../app/Views/templates/export/datasetColumnChange.tpl:46
 #: ../../../app/Views/templates/export/exportTemplateChange.tpl:50
 #: ../../../app/Views/templates/request/requestChange.tpl:45
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrordisplay.tpl:9
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrordisplay.tpl:14
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/request/requestChange.tpl:43
 msgid "Retour à la liste"
 msgstr "Back to the list"
@@ -4545,7 +4580,7 @@ msgstr "Back to the list"
 #: ../../../app/Views/templates/gestion/borrowingChange.tpl:38
 #: ../../../app/Views/templates/gestion/subsampleChange.tpl:126
 #: ../../../app/Views/templates/gestion/eventChange.tpl:34
-#: ../../../app/Views/templates/gestion/movementChange.tpl:238
+#: ../../../app/Views/templates/gestion/movementChange.tpl:245
 #: ../../../app/Views/templates/odk/odkChange.tpl:15
 #: ../../../app/Views/templates/exportmodel/exportModelChange.tpl:31
 #: ../../../app/Views/templates/param/borrowerChange.tpl:15
@@ -4571,7 +4606,7 @@ msgstr "Value:"
 #: ../../../app/Views/templates/gestion/borrowingChange.tpl:89
 #: ../../../app/Views/templates/gestion/subsampleChange.tpl:265
 #: ../../../app/Views/templates/gestion/eventChange.tpl:94
-#: ../../../app/Views/templates/gestion/movementChange.tpl:351
+#: ../../../app/Views/templates/gestion/movementChange.tpl:358
 #: ../../../app/Views/templates/odk/odkDisplay.tpl:149
 #: ../../../app/Views/templates/odk/odkChange.tpl:111
 #: ../../../app/Views/templates/odk/odkSampleList.tpl:119
@@ -5191,52 +5226,56 @@ msgstr "Date of booking:"
 msgid "Réservation effectuée par :"
 msgstr "Booking made by:"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:73
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:57
+msgid "Emplacement disponible"
+msgstr "Available location"
+
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:108
 msgid "Dans le stock"
 msgstr "In stock"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:75
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:110
 msgid "Hors du stock"
 msgstr "Not in stock"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:230
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:266
 msgid "Mouvement créé"
 msgstr "Movement generated"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:303
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:344
 msgid "Objet à entrer ou déplacer / sortir"
 msgstr "Object to store or move / remove"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:306
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:333
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:347
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:374
 msgid "Effacer"
 msgstr "Clean"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:318
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:359
 msgid "Motif du déstockage..."
 msgstr "Reason for removing..."
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:330
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:371
 msgid "Contenant de destination"
 msgstr "Destination container"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:339
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:380
 msgid "Colonne :"
 msgstr "Column:"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:343
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:384
 msgid "Ligne:"
 msgstr "Row:"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:353
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:394
 msgid "Entrer"
 msgstr "Entry"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:360
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:401
 msgid "Sortir"
 msgstr "Remove"
 
-#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:377
+#: ../../../app/Views/templates/gestion/smallMovementChange.tpl:418
 msgid "Lecture de l'objet"
 msgstr "Scan the object"
 
@@ -5263,6 +5302,16 @@ msgstr "Reason"
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/droits/loginList.tpl:30
 msgid "Utilisateur"
 msgstr "User"
+
+#: ../../../app/Views/templates/gestion/objectMovementList.tpl:37
+#: ../../../app/Views/templates/gestion/movementList.tpl:82
+msgid "colonne :"
+msgstr "column:"
+
+#: ../../../app/Views/templates/gestion/objectMovementList.tpl:38
+#: ../../../app/Views/templates/gestion/movementList.tpl:83
+msgid "ligne :"
+msgstr "line:"
 
 #: ../../../app/Views/templates/gestion/documentChange.tpl:11
 msgid "La taille du ou des fichiers dépasse celle autorisée"
@@ -6315,7 +6364,7 @@ msgid "Création - modification d'un contenant"
 msgstr "Add / edit a container"
 
 #: ../../../app/Views/templates/gestion/containerChange.tpl:123
-#: ../../../app/Views/templates/gestion/movementChange.tpl:231
+#: ../../../app/Views/templates/gestion/movementChange.tpl:238
 msgid "Retour à la liste des contenants"
 msgstr "Back to the list of containers"
 
@@ -6561,7 +6610,7 @@ msgid "contenants(s) sélectionné(s)"
 msgstr "selected container(s)"
 
 #: ../../../app/Views/templates/gestion/containerListDetail.tpl:252
-#: ../../../app/Views/templates/gestion/movementChange.tpl:164
+#: ../../../app/Views/templates/gestion/movementChange.tpl:165
 msgid "objets"
 msgstr "objects"
 
@@ -6626,7 +6675,7 @@ msgid "Création - modification d'un échantillon"
 msgstr "Add / edit a sample"
 
 #: ../../../app/Views/templates/gestion/sampleChangeTab.tpl:543
-#: ../../../app/Views/templates/gestion/movementChange.tpl:231
+#: ../../../app/Views/templates/gestion/movementChange.tpl:238
 msgid "Retour à la liste des échantillons"
 msgstr "Back to the list of samples"
 
@@ -6906,7 +6955,7 @@ msgstr "Create / Edit a sample or a sub-sample return"
 
 #: ../../../app/Views/templates/gestion/subsampleChange.tpl:139
 #: ../../../app/Views/templates/gestion/eventChange.tpl:46
-#: ../../../app/Views/templates/gestion/movementChange.tpl:289
+#: ../../../app/Views/templates/gestion/movementChange.tpl:296
 #: ../../../app/Views/templates/gestion/eventSearchList.tpl:411
 #: ../../../vendor/equinton/ppci/src/Views/templates/ppci/ident/loginsaisie.tpl:120
 msgid "Date :"
@@ -7106,27 +7155,26 @@ msgstr "Other information"
 msgid "Identifiant ou UUID :"
 msgstr "Identifier or UUID:"
 
-#: ../../../app/Views/templates/gestion/movementChange.tpl:78
+#: ../../../app/Views/templates/gestion/movementChange.tpl:79
 msgid ""
-"L'UID de l'objet et du contenant sont identiques : vous ne pouvez pas "
-"déplacer un objet dans lui même"
+"L objet et le contenant sont identiques : vous ne pouvez pas déplacer un "
+"objet dans lui même"
 msgstr ""
-"The UID of the sample and the container are the same: you can't move an "
-"object within in"
+"The object and the container are the same: you can't move an object within in"
 
-#: ../../../app/Views/templates/gestion/movementChange.tpl:253
+#: ../../../app/Views/templates/gestion/movementChange.tpl:260
 msgid "Objet :"
 msgstr "Object:"
 
-#: ../../../app/Views/templates/gestion/movementChange.tpl:258
+#: ../../../app/Views/templates/gestion/movementChange.tpl:265
 msgid "Entrer ou déplacer dans :"
 msgstr "Store or move into:"
 
-#: ../../../app/Views/templates/gestion/movementChange.tpl:287
+#: ../../../app/Views/templates/gestion/movementChange.tpl:294
 msgid "Détails :"
 msgstr "Details:"
 
-#: ../../../app/Views/templates/gestion/movementChange.tpl:340
+#: ../../../app/Views/templates/gestion/movementChange.tpl:347
 msgid "Utilisateur :"
 msgstr "User:"
 
@@ -10444,7 +10492,7 @@ msgstr "Variable name"
 msgid "Contenu"
 msgstr "Content"
 
-#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrordisplay.tpl:3
+#: ../../../vendor/equinton/ppci/src/Views/templates/ppci/utils/logerrordisplay.tpl:4
 msgid "Contenu du fichier "
 msgstr "File content"
 

@@ -2,13 +2,14 @@ News
 ====================
 Translated with DeepL.com (free version)
 
-Version v27.0.0 of 1/12/2026
+Version v27.0.0 of 9/12/2026
 -----------------------------
 Bug fixes:
 - when importing containers, it was possible to create duplicates even though the uniqueness setting had been enabled
 - the English documentation was no longer available
 - when creating movements, it is no longer possible to enter an item if the location is full (row, column), and the programme checks that the column or row number actually exists
 - in object grids, the display of row or column numbers as letters was no longer working
+- when creating movements, it was not possible to enter column or row numbers using letters
 
 New features:
 - It is now possible to hide sample storage information from unauthorised users, i.e. those without access rights to the collection

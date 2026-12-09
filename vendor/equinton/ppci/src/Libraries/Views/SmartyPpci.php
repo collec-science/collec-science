@@ -7,7 +7,7 @@ use \Smarty\Smarty;
 use \Ppci\Config\SmartyParam;
 use \Ppci\Models\Menu;
 use \App\Libraries\BeforeDisplay;
-
+use Ppci\Libraries\HelpPpci;
 
 class SmartyPpci
 {
@@ -56,6 +56,7 @@ class SmartyPpci
     public $templateMain;
     protected \Smarty $smarty;
     protected $isSent = false;
+    public HelpPpci $helpPpci;
     /**
      * var @App
      */
@@ -195,7 +196,7 @@ class SmartyPpci
     function fetch(string $template)
     {
         return $this->smarty->fetch($template);
-    }    
+    }
     /**
      * Method help: add a link to open inline help
      *
@@ -203,18 +204,24 @@ class SmartyPpci
      *
      * @return void
      */
-    function help(string $address, $varname = "help")
+    function help(string $key, $varname = "help")
     {
+        /**
+         * @var HelpPpci
+         */
+        if (!isset($this->helpPpci)) {
+            $this->helpPpci = new HelpPpci;
+        }
+        $address = $this->helpPpci->get($key);
         if (!empty($address)) {
 
-            $link = '<a href="' . $this->app->docroot . "/" . $address . '" target="online-help">' .
+            $link = '<a href="' . $this->app->docroot . "/" . $address . '" target="'.$this->app->doctarget.'">' .
                 '<img src="display/images/framework/help.png" height="25">&nbsp;' .
                 _("Aide en ligne") .
                 '</a>';
             /**
              * var SmartyPpci
              */
-
             $this->htmlVars[] = $varname;
             $this->smarty->assign($varname, $link);
         }

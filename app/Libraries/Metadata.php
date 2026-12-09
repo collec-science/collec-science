@@ -39,8 +39,8 @@ class Metadata extends PpciLibrary
         } catch (PpciException $e) {
             $this->message->set($e->getMessage());
         }
-        $this->vue->help(_("objets/les-métadonnées.html"));
-        $this->vue->help(_("maintain/régénérer-les-modèles-de-métadonnées-ou-renommer-un-champ.html"),"helpRegenerate");
+        $this->vue->help("metadata");
+        $this->vue->help("metadataRegenerate","helpRegenerate");
         return $this->vue->send();
     }
     function display()

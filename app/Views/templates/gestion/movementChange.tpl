@@ -3,6 +3,7 @@
 		var options;
 		var type_init = "{if $data.container_type_id > 0}{$data.container_type_id}{else}0{/if}";
 		var type_movement = "{$data.movement_type_id}";
+		var isStart = true;
 		/*
 		 * Recherche du type a partir de la famille
 		 */
@@ -75,7 +76,7 @@
 			var container_uid = $("#container_uid").val();
 			if (uid == container_uid) {
 				event.preventDefault();
-				alert("{t}L'UID de l'objet et du contenant sont identiques : vous ne pouvez pas déplacer un objet dans lui même{/t}");
+				alert("{t}L objet et le contenant sont identiques : vous ne pouvez pas déplacer un objet dans lui même{/t}");
 			}
 		});
 		/*
@@ -135,7 +136,7 @@
 							var content = '<table class="table table-bordered"><tr><th class="center">{t}Ligne/colonne{/t}</th>';
 							for (var col = 1; col <= columnNumber; col++) {
 								content += '<th class="center"><b>';
-								if (column_in_char == 1) {
+								if (column_in_char == 't') {
 									content += String.fromCharCode(cl + 64);
 								} else {
 									content += cl;
@@ -148,7 +149,7 @@
 							var currentLine = realln;
 							lines.forEach(function (line) {
 								content += '<tr><td><b>';
-								if (line_in_char == 1) {
+								if (line_in_char == 't') {
 									content += String.fromCharCode(ln + 64);
 								} else {
 									content += ln;
@@ -168,7 +169,7 @@
 												if (nb > 0) {
 													content += "<br>";
 												}
-												content += '<span class="nowrap">' + item.uid + " " + item.identifier + '</span>';
+												content += '<span role="button" tabindex="0" class="nowrap">' + item.uid + " " + item.identifier + '</span>';
 												nb++;
 											}
 										});
@@ -187,17 +188,19 @@
 				});
 		}
 		function isSlotFull() {
-			var uid = $("#container_uid").val();
+			var containerUid = $("#container_uid").val();
 			var line = $("#line_number").val();
 			var column = $("#column_number").val();
-			if (type_movement == 1 && uid > 0 && line > 0 && column > 0) {
+			var uid = $("#uid").val();
+			if (type_movement == 1 && containerUid > 0 && line > 0 && column > 0 && uid > 0) {
 
 				$.getJSON(
 					"containerIsSlotFull",
 					{
-						"uid": uid,
+						"container_uid": containerUid,
 						"line": line,
-						"column": column
+						"column": column,
+						"uid": uid
 					},
 					function (data) {
 						if (data != null) {
@@ -218,7 +221,11 @@
 			isSlotFull();
 		});
 		$(".slotFull").change(function () {
-			isSlotFull();
+			if (!isStart) {
+				isSlotFull();
+			} else {
+				isStart = false;
+			}
 		});
 	});
 
@@ -303,13 +310,13 @@
 					<div class="row">
 						<label for="line_number" class="form-label col-4">{t}N° de ligne :{/t}</label>
 						<div class="col-8">
-							<input id="line_number" name="line_number" value="{$data.line_number}" class="form-control nombre slotFull" title="{t}N° de la ligne de rangement dans le contenant{/t}">
+							<input id="line_number" name="line_number" value="{$data.line_number}" class="form-control slotFull" title="{t}N° de la ligne de rangement dans le contenant{/t}">
 						</div>
 					</div>
 					<div class="row">
 						<label for="column_number" class="form-label col-4">{t}N° de colonne :{/t}</label>
 						<div class="col-8">
-							<input id="column_number" name="column_number" value="{$data.column_number}" class="form-control nombre slotFull" title="{t}N° de la colonne de rangement dans le contenant{/t}">
+							<input id="column_number" name="column_number" value="{$data.column_number}" class="form-control slotFull" title="{t}N° de la colonne de rangement dans le contenant{/t}">
 						</div>
 					</div>
 					{/if}

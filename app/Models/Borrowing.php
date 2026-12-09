@@ -72,7 +72,7 @@ class Borrowing extends PpciModel
     /**
      * Get the list of borrowings by a borrower
      *
-     * @param [type] $borrower_id
+     * @param int $borrower_id
      * @param boolean $is_active
      * @return void
      */
@@ -87,7 +87,7 @@ class Borrowing extends PpciModel
     /**
      * Get the list of borrowings for a uid
      *
-     * @param [type] $uid
+     * @param int $uid
      * @param boolean $is_active
      * @return void
      */
@@ -123,7 +123,7 @@ class Borrowing extends PpciModel
      * @param Container $container
      * @return int
      */
-    function setBorrowing($uid, $borrower_id, $borrowing_date, $expected_return_date, ObjectClass $object = null, Container $container = null)
+    function setBorrowing($uid, $borrower_id, $borrowing_date, $expected_return_date, $object = null, $container = null)
     {
         $data = array(
             "uid" => $uid,
@@ -167,7 +167,7 @@ class Borrowing extends PpciModel
      * @param Container $container
      * @return void
      */
-    function setReturn($uid, $return_date)
+    function setReturn($uid, $return_date, $object = null, $container = null)
     {
         if ($uid > 0 && !empty($return_date)) {
             if (str_contains($return_date, '-')) {

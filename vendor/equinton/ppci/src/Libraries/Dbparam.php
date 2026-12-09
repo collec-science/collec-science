@@ -14,6 +14,7 @@ class Dbparam extends PpciLibrary
         $vue->set($this->dataclass->getListe(2), "data");
 		$vue->set("ppci/dbparamListChange.tpl", "corps");
         $vue->set($_SESSION["locale"], "locale");
+        $vue->help("dbparam");
         return $vue->send();
     }
     function writeGlobal() {

@@ -15,12 +15,14 @@ use Ppci\Models\PpciModel;
 class Sample extends PpciModel
 {
 
-    private $sql = "select distinct on (s.uid) s.sample_id, s.uid,
-					s.collection_id, collection_name, collection_description, no_localization, s.sample_type_id, s.dbuid_origin,
-                    sample_type_name, s.sample_creation_date, s.sampling_date, s.metadata, s.expiration_date,
-                    s.campaign_id, campaign_name,camp.uuid as campaign_uuid, campaign_description,
-                    s.parent_sample_id, s.history,
-					st.multiple_type_id, s.multiple_value, st.multiple_unit, mt.multiple_type_name,
+    private $sql = "SELECT distinct on (s.uid) 
+          s.sample_id, s.uid,
+          s.collection_id, collection_name, collection_description, no_localization, container_showable,
+          s.sample_type_id, s.dbuid_origin,
+          sample_type_name, s.sample_creation_date, s.sampling_date, s.metadata, s.expiration_date,
+          s.campaign_id, campaign_name,camp.uuid as campaign_uuid, campaign_description,
+          s.parent_sample_id, s.history,
+          st.multiple_type_id, s.multiple_value, st.multiple_unit, mt.multiple_type_name,
           so.identifier,
           case when so.wgs84_x is not null then so.wgs84_x else sp.sampling_place_x end as wgs84_x,
           case when so.wgs84_y is not null then so.wgs84_y else sp.sampling_place_y end as wgs84_y,
@@ -33,11 +35,11 @@ class Sample extends PpciModel
           so.object_login,
           pso.uid as parent_uid, pso.identifier as parent_identifier, pso.uuid as parent_uuid,
           voip.identifiers as parent_identifiers,
-					ct.container_type_name, product_name,risk_name,
-					s.operation_id, protocol_name, protocol_year, protocol_version, operation_name, operation_order,operation_version,operation_code,
-					document_id, voi.identifiers,
-					movement_date, movement_type_name, movement_type_id,
-					sp.sampling_place_id, sp.sampling_place_name,
+          ct.container_type_name, product_name,risk_name,
+          s.operation_id, protocol_name, protocol_year, protocol_version, operation_name, operation_order,operation_version,operation_code,
+          document_id, voi.identifiers,
+          movement_date, movement_type_name, movement_type_id,
+          sp.sampling_place_id, sp.sampling_place_name,
           lm.line_number, lm.column_number,
           container_uid, oc.identifier as container_identifier, oc.uuid as container_uuid, lmct.container_type_name as storage_type_name,
           case when ro.referent_name is not null then ro.referent_id else cr.referent_id end as real_referent_id,
@@ -99,7 +101,7 @@ class Sample extends PpciModel
     private $paramSearch = array();
     private $data = array();
     public ObjectClass $object;
-    public $container, $event, $country, $collection;
+    public mixed $container, $event, $country, $collection;
     public Subsample $subsample;
     public Campaign $campaign;
     public Samplehisto $samplehisto;
@@ -189,7 +191,7 @@ class Sample extends PpciModel
         return $retour;
     }
 
-    public function readFromId($sample_id)
+    public function readFromId(int $sample_id)
     {
         $sql = $this->sql . $this->from . " where s.sample_id = :sample_id:";
         $data["sample_id"] = $sample_id;
@@ -330,7 +332,7 @@ class Sample extends PpciModel
                         throw new PpciException(sprintf(_("La métadonnée %s est obligatoire, mais n'a pas été renseignée"), $mfield["name"]));
                     }
                 }
-                $data["metadata"] = json_encode($metadata);
+                $data["metadata"] = json_encode($metadata, JSON_UNESCAPED_UNICODE);
                 if (parent::write($data) > 0) {
                     if (!empty($data["metadata"])) {
                         /**
@@ -344,7 +346,7 @@ class Sample extends PpciModel
                             foreach ($md as $k => $v) {
                                 $cmd[$k] = $v;
                             }
-                            $child["metadata"] = json_encode($cmd);
+                            $child["metadata"] = json_encode($cmd, JSON_UNESCAPED_UNICODE);
                             $this->write($child);
                         }
                     }
@@ -658,6 +660,7 @@ class Sample extends PpciModel
                 }
                 if (!empty($param["select_date"])) {
                     $tablefield = "s";
+                    $field = "";
                     switch ($param["select_date"]) {
                         case "cd":
                             $field = "sample_creation_date";
@@ -880,6 +883,15 @@ class Sample extends PpciModel
                 }
             } else {
                 $list[$k]["metadata"] = "";
+            }
+            /**
+             * delete the location of the sample
+             */
+            if ($v["container_showable"] == 0 && $modifiable == 0) {
+                $list[$k]["container_identifier"] = "";
+                $list[$k]["container_uuid"] = "";
+                $list[$k]["storage_type_name"] = "";
+                $list[$k]["container_uid"] = "";
             }
         }
         /**
@@ -1148,7 +1160,7 @@ class Sample extends PpciModel
      * Verifie que l'echantillon peut etre importe
      *
      * @param array $row
-     * @throws SampleException
+     * @throws PpciException
      * @return boolean
      */
     public function verifyBeforeImport($row)
@@ -1382,7 +1394,6 @@ class Sample extends PpciModel
      * Recherche l'uid a partir du dbuid_origin
      *
      * @param string $dbuidorigin
-     * @return number
      */
     public function getUidFromDbuidOrigin($dbuidorigin)
     {
@@ -1930,7 +1941,15 @@ class Sample extends PpciModel
     {
         $sql = "reindex table sample";
         $this->executeQuery($sql, null, true);
-    }
+    }    
+    /**
+     * Method renameMetadataFieldGlobal
+     *
+     * @param string $old [explicite description]
+     * @param string $new [explicite description]
+     *
+     * @return void
+     */
     function renameMetadataFieldGlobal($old, $new)
     {
         $old = addslashes($old);
@@ -1964,5 +1983,30 @@ class Sample extends PpciModel
             }
         }
         return $back;
+    }
+    function getUid(string $typeIdentifier, string $value, int $collection_id = 0)
+    {
+        $sql = "SELECT uid from object
+                join sample using (uid)";
+        $param = ["value" => $value];
+        if ($typeIdentifier == "identifier" || $typeIdentifier == "uuid") {
+            $sql .= " where $typeIdentifier = :value:";
+        } else {
+            $sql .= " join object_identifier using (uid)
+                    join identifier_type using (identifier_type_id)
+                    where identifier_type_code = :type:
+                    and object_identifier_value = :value:";
+            $param["type"] = $typeIdentifier;
+        }
+        if ($collection_id > 0) {
+            $sql .= " and collection_id = :colid:";
+            $param["colid"] = $collection_id;
+        }
+        $res = $this->readParam($sql, $param);
+        if ($res["uid"] > 0) {
+            return $res["uid"];
+        } else {
+            return 0;
+        }
     }
 }

@@ -95,7 +95,7 @@ class Sample extends PpciLibrary
             if ($_REQUEST["samplesearch_collection"] == 1) {
                 $dsamplesearch["collection_id"] = $_REQUEST["collection_id"];
             }
-            $samplesearch_id = $samplesearch->ecrire($dsamplesearch, $dsamplesearch["collection_id"]);
+            $samplesearch_id = $samplesearch->write($dsamplesearch, $dsamplesearch["collection_id"]);
         }
         /**
          * Delete a request
@@ -168,9 +168,9 @@ class Sample extends PpciLibrary
          * online help
          */
 
-        $this->vue->help(_("objets/les-opérations-globales-sur-les-échantillons.html"), "helpsamplegroup");
-        $this->vue->help(_("gestion/chercher-les-échantillons.html"), "helpsamplesearch");
-        $this->vue->help(_("gestion/la-liste-des-échantillons.html"), "helpsamplelist");
+        $this->vue->help("sampleOperations", "helpsamplegroup");
+        $this->vue->help("sampleSearch", "helpsamplesearch");
+        $this->vue->help("sampleList", "helpsamplelist");
         return $this->vue->send();
     }
     function searchAjax()
@@ -205,15 +205,27 @@ class Sample extends PpciLibrary
                 $this->vue->set($metadata, "metadata");
             }
             /**
+             * Recuperation des mouvements
+             */
+            $movement = new Movement();
+            $container = new Container();
+            
+            if ($data["container_showable"] == 1 || $is_modifiable) {
+                /**
+                 * Recuperation de la hiérarchie des contenants
+                 */
+                $this->vue->set($container->getAllParents($data["uid"]), "parents");
+                $withDetail = true;
+            } else {
+                $withDetail = false;
+            }
+            $this->vue->set($movements = $movement->getAllMovements($this->id, $withDetail), "movements");
+            /**
              * Recuperation des identifiants associes
              */
             $oi = new ObjectIdentifier();
             $this->vue->set($oi->getListFromUid($data["uid"]), "objectIdentifiers");
-            /**
-             * Recuperation des contenants parents
-             */
-            $container = new Container();
-            $this->vue->set($container->getAllParents($data["uid"]), "parents");
+
             /**
              * Recuperation des evenements
              */
@@ -221,11 +233,7 @@ class Sample extends PpciLibrary
             $this->vue->set($events = $event->getListeFromUid($data["uid"]), "events");
             $eventType = new EventType();
             $this->vue->set($eventType->getListeFromCategory("sample", $data["collection_id"]), "eventType");
-            /**
-             * Recuperation des mouvements
-             */
-            $movement = new Movement();
-            $this->vue->set($movements = $movement->getAllMovements($this->id), "movements");
+
             /**
              * Recuperation des echantillons associes
              */
@@ -318,9 +326,9 @@ class Sample extends PpciLibrary
         /**
          * add help link
          */
-        $this->vue->help(_("objets/les-échantillons.html"));
-        $this->vue->help(_("gestion/prêter-un-ou-plusieurs-échantillons.html"), "helpborrowing");
-        $this->vue->help(_("gestion/la-liste-des-échantillons.html"), "helpsamplelist");
+        $this->vue->help("sample");
+        $this->vue->help("sampleBorrowing", "helpborrowing");
+        $this->vue->help("sampleList", "helpsamplelist");
         $this->vue->set("sample", "moduleParent");
         $this->vue->set("gestion/sampleDisplay.tpl", "corps");
         return $this->vue->send();
@@ -440,7 +448,7 @@ class Sample extends PpciLibrary
                     }
                 }
             }
-            $_REQUEST["metadata"] = json_encode($metadata);
+            $_REQUEST["metadata"] = json_encode($metadata, JSON_UNESCAPED_UNICODE);
             $this->id = $this->dataWrite($_REQUEST);
             $db->transCommit();
             $_REQUEST[$this->keyName] = $this->id;
@@ -655,7 +663,7 @@ class Sample extends PpciLibrary
                 $db->transBegin();
                 foreach ($_POST["uids"] as $uid) {
                     if ($_POST["container_uid"] == $uid) {
-                        throw new PpciException(sprintf(_("L'objet %s ne peut être stocké dans lui-même", $uid)));
+                        throw new PpciException(sprintf(_("L'objet %s ne peut être stocké dans lui-même"), $uid));
                     }
                     $movement->addMovement($uid, null, 1, $_POST["container_uid"], $_SESSION["login"], $_POST["storage_location"], null, null, $_POST["column_number"], $_POST["line_number"]);
                 }
@@ -731,13 +739,13 @@ class Sample extends PpciLibrary
         $this->vue->set($separator, "separator");
         isset($_REQUEST["utf8_encode"]) ? $encode = $_REQUEST["utf8_encode"] : $encode = 0;
         $this->vue->set($encode, "utf8_encode");
-        $this->vue->help(_("gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-un-logiciel-tiers.html"));
+        $this->vue->help("sampleImportExternal");
         return $this->vue->send();
     }
     function importStage2()
     {
         $this->vue = service("Smarty");
-        $this->vue->help(_("gestion/importer-des-échantillons-externes-ou-modifier-les-échantillons-avec-un-logiciel-tiers.html"));
+        $this->vue->help("sampleImportExternal");
         unset($_SESSION["realfilename"]);
         if (file_exists($_FILES['upfile']['tmp_name'])) {
             try {
@@ -980,7 +988,14 @@ class Sample extends PpciLibrary
         $this->vue->set($this->dataclass->getChildren($_REQUEST["uid"]));
         return $this->vue->send();
     }
-
+    
+    /**
+     * Method setRelatedTablesToView
+     *
+     * @param mixed $vue [explicite description]
+     *
+     * @return void
+     */
     function setRelatedTablesToView($vue)
     {
         $vue->set($_SESSION["collections"], "collections");

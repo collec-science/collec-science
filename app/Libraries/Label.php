@@ -49,7 +49,7 @@ class Label extends PpciLibrary
         $this->vue->set($this->dataclass->getListe(2), "data");
         $this->vue->set("param/labelList.tpl", "corps");
         $this->setRelatedTablesToView($this->vue);
-        $this->vue->help(_("parametres/créer-ou-modifier-un-modèle-d’étiquettes.html"));
+        $this->vue->help("labelCreate");
         return $this->vue->send();
     }
     function change()
@@ -62,7 +62,7 @@ class Label extends PpciLibrary
         $this->vue->set($barcode->getListe(1), "barcodes");
         $this->vue->set($metadata->getListe(), "metadata");
         $this->vue->set($optical->getListToChange($this->id), "opticals");
-        $this->vue->help(_("parametres/créer-ou-modifier-un-modèle-d’étiquettes.html"));
+        $this->vue->help("labelCreate");
         return $this->vue->send();
     }
     function write()
@@ -169,7 +169,7 @@ class Label extends PpciLibrary
             $vue->set($_REQUEST["label_id"], "label_id");
         }
         $vue->set($this->dataclass->getListe(2), "labels");
-        $directPrintEnabled = $this->appConfig->print_direct_command;
+        $directPrintEnabled = $this->appConfig->print_direct_enabled;
         $vue->set($directPrintEnabled, "directPrintEnabled");
         if ($directPrintEnabled) {
             $printer = new Printer;

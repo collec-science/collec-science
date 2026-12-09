@@ -993,7 +993,7 @@ class ObjectClass extends PpciModel
     /**
      * Supprime les fichiers png apres generation
      *
-     * @param unknown $path
+     * @param string $path
      */
     function eraseQrcode($path)
     {
@@ -1070,7 +1070,7 @@ class ObjectClass extends PpciModel
      * get the content of an object with its type (type_name)
      *
      * @param [type] $uid
-     * @return void
+     * @return array
      */
     function readWithType($id, $field = "uid")
     {

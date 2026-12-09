@@ -33,7 +33,7 @@ class DatasetColumn extends PpciLibrary
     function change()
     {
         $this->vue = service('Smarty');
-        $this->vue->help("gestion/préparer-un-modèle-d'exportation.html#Décrire_les_colonnes_dans_le_modèle_de_jeu_de_données_0");
+        $this->vue->help("datasetColumn");
 
         $this->dataRead($this->id, "export/datasetColumnChange.tpl", $this->parentId);
         /**

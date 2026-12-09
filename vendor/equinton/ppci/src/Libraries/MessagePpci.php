@@ -1,4 +1,5 @@
 <?php
+
 namespace Ppci\Libraries;
 
 class MessagePpci
@@ -40,7 +41,7 @@ class MessagePpci
         $this->_message[] = $value;
         if ($is_error) {
             $this->is_error = true;
-            log_message("error", $_SERVER["HTTP_HOST"].$_SERVER["REQUEST_URI"]." --> ".$value);
+            log_message("error", $_SERVER["HTTP_HOST"] .$this->purgeUrl($_SERVER["REQUEST_URI"]) . " --> " . $value);
         }
     }
 
@@ -74,7 +75,7 @@ class MessagePpci
         /**
          * Add message to CodeIgniter logs
          */
-        log_message("error", $_SERVER["HTTP_HOST"].$_SERVER["REQUEST_URI"]." --> ".$message);
+        log_message("error", $_SERVER["HTTP_HOST"] . $this->purgeUrl($_SERVER["REQUEST_URI"]) . " --> " . $message);
     }
 
     /**
@@ -142,5 +143,13 @@ class MessagePpci
     function displaySyslog(bool $level = true)
     {
         $this->_displaySyslog = $level;
+    }
+
+    function purgeUrl(string $url):string {
+        $posVars = strpos($url, "?");
+        if ($posVars) {
+            $url = substr($url, 0, $posVars);
+        }
+        return $url;
     }
 }

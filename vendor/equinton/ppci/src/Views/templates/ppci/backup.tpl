@@ -1,6 +1,11 @@
 <div class="container">
-    <div class="row">
-        <h2>{t}Sauvegarde de la base de données{/t}</h2>
+    <div class="row align-items-center">
+        <div class="col-auto">
+            <h2>{t}Sauvegarde de la base de données{/t}</h2>
+        </div>
+        <div class="col-auto">
+            {$help}
+        </div>
     </div>
     <div class="row">
         <p>{t}Ce module est destiné à réaliser une sauvegarde exceptionnelle de la base de données{/t}<br>

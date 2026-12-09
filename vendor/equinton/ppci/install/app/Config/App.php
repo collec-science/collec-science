@@ -319,11 +319,12 @@ class App extends BaseConfig
      * root of the doc (url)
      */
     public $docroot = "https://equinton.github.io/ppcidocs";
+     public $doctarget = "ppci-online-help";
     /**
      *
      * @var string
      */
-    public $copyright = "Copyright © 2024 - All rights reserved. Author : Éric Quinton - Software distributed under AGPL license";
+    public $copyright = "Copyright © 2024-2026 - All rights reserved. Author : Éric Quinton - Software distributed under AGPL license";
 
     /**
      * Max duration of a session

@@ -6,16 +6,24 @@
 <script>
 	$(document).ready(function () {
 		$(".slotFull").change(function () {
-			var uid = $("#container_uid").val();
+			var container_uid = $("#container_uid").val();
 			var line = $("#line_number").val();
+			if (!Number.isInteger(line)) {
+				line = line.toUpperCase().charCodeAt(0)-64;
+			}
 			var column = $("#column_number").val();
-			if (uid > 0 && line > 0 && column > 0) {
+			if (!Number.isInteger(column)) {
+				column = column.toUpperCase().charCodeAt(0)-64;
+			}
+			var object_uid = $("#object_uid").val();
+			if (object_uid > 0 && line > 0 && column > 0 && container_uid > 0) {
 				$.getJSON(
 					"containerIsSlotFull",
 					{
-						"uid": uid,
+						"container_uid": container_uid,
 						"line": line,
-						"column": column
+						"column": column,
+						"uid": object_uid
 					},
 					function (data) {
 						if (data != null) {
@@ -162,13 +170,13 @@
 			<div class="row">
 				<label for="line_number" class="form-label col-4">{t}N° de ligne :{/t}</label>
 				<div class="col-8">
-					<input id="line_number" name="line_number" value="{$data.line_number}" class="form-control nombre slotFull" title="{t}N° de la ligne de rangement dans le container{/t}">
+					<input id="line_number" name="line_number" value="{$data.line_number}" class="form-control slotFull" title="{t}N° de la ligne de rangement dans le container{/t}">
 				</div>
 			</div>
 			<div class="row">
 				<label for="column_number" class="form-label col-4">{t}N° de colonne :{/t}</label>
 				<div class="col-8">
-					<input id="column_number" name="column_number" value="{$data.column_number}" class="form-control nombre slotFull" title="{t}N° de la colonne de rangement dans le container{/t}">
+					<input id="column_number" name="column_number" value="{$data.column_number}" class="form-control slotFull" title="{t}N° de la colonne de rangement dans le container{/t}">
 				</div>
 			</div>
 

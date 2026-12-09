@@ -12,13 +12,19 @@
 	});
 </script>
 <div class="container">
-	<h2>{t}Liste des logins déclarés dans le module de gestion des droits{/t}</h2>
+	<div class="row align-items-center">
+		<div class="col-auto">
+			<h2>{t}Liste des logins déclarés dans le module de gestion des droits{/t}</h2>
+		</div>
+		<div class="col-auto">
+			{$help}
+		</div>
+	</div>
 	<div class="row">
 		<a href="aclloginChange?acllogin_id=0">
 			{t}Nouveau login...{/t}
 		</a>
-		<table id="loginListe" class="table table-bordered table-hover datatable-searching display" id="table_id"
-			data-order='[[ 0, "asc" ]]' data-page-length='25'>
+		<table id="loginListe" class="table table-bordered table-hover datatable-searching display" id="table_id" data-order='[[ 0, "asc" ]]' data-page-length='25'>
 			<thead>
 				<tr>
 					<th>{t}Utilisateur{/t}</th>

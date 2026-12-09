@@ -43,11 +43,28 @@ class ErrorLogs extends PpciLibrary
     function getContentFile(string $filename)
     {
         $this->getErrorFiles();
+
         if (in_array($filename, $this->files)) {
             $vue = service("Smarty");
             $vue->set($filename, "filename");
-            $vue->set(file($this->path . "/$filename"), "logs");
+            $content = file($this->path . "/$filename");
+            /**
+             * filter token information
+             */
+            if  ($content != str_ireplace("token=", "XX", $content) ) {
+                $filtered = [];
+                foreach ($content as $line) {
+                    $pos = strpos($line, "token=");
+                    if ($pos) {
+                        $line = substr($line, 0, $pos + 6) . "xxxx" . substr($line, $pos + 70);
+                    }
+                    $filtered[] = $line;
+                }
+                $content = $filtered;
+            }
+            $vue->set($content, "logs");
             $vue->set("ppci/utils/logerrordisplay.tpl", "corps");
+            $vue->help("errorlog");
             return $vue->send();
         } else {
             throw new PpciException(_("Le fichier demandé n'existe pas"), true);
@@ -75,6 +92,7 @@ class ErrorLogs extends PpciLibrary
         }
         $vue->set($files, "logfiles");
         $vue->set("ppci/utils/logerrorlist.tpl", "corps");
+        $vue->help("errorlog");
         return $vue->send();
     }
     function purgeLogs(int $duration = 365)

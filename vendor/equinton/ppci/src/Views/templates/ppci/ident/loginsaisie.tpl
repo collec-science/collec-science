@@ -25,7 +25,7 @@
 			if (error) {
 				alert(message);
 				event.preventDefault();
-			}				
+			}
 		});
 
 		$("#generate").click(function () {
@@ -74,7 +74,14 @@
 </script>
 <div class="container">
 	<div class="container">
-		<h2>{t}Saisie/modification d'un compte{/t}</h2>
+		<div class="row align-items-center">
+			<div class="col-auto">
+				<h2>{t}Saisie/modification d'un compte{/t}</h2>
+			</div>
+			<div class="col-auto">
+				{$help}
+			</div>
+		</div>
 		<div class="row">
 			<a href="loginList">
 				<img src="display/images/list.png" height="25">

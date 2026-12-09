@@ -992,19 +992,13 @@ class Container extends PpciModel
     }
     function is_unique(int $uid, string $identifier): bool
     {
-        if ($_SESSION["containerNameUnique"] == 1) {
+        if ($_SESSION["dbparams"]["containerNameUnique"] == 1) {
             $sql = "select count(*) as nb 
-    from object
-    join container using (uid)
-    where identifier = :identifier:
-    and uid <> :uid:";
-            $res = $this->lireParamAsPrepared(
-                $sql,
-                array(
-                    "uid" => $uid,
-                    "identifier" => $identifier
-                )
-            );
+                    from object
+                    join container using (uid)
+                    where identifier = :identifier:
+                    and uid <> :uid:";
+            $res = $this->readParam($sql, ["uid" => $uid, "identifier" => $identifier]);
             if ($res["nb"] >= 1) {
                 return false;
             } else {
@@ -1060,16 +1054,25 @@ class Container extends PpciModel
      * @param integer $column
      * @return integer
      */
-    function getNumberObjectsBySlot(int $uid, int $line, int $column): int
+    function getNumberObjectsBySlot(int $container_uid, int $line, int $column, int $uid = 0): int
     {
         $number = 0;
-        $sql = "select count(*) as number 
+        $sql = "SELECT count(*) as number 
                 from last_movement
                 where movement_type_id = 1
-                and container_uid = :uid:
+                and container_uid = :containeruid:
                 and line_number = :line:
                 and column_number = :column:";
-        $res = $this->lireParam($sql, ["uid" => $uid, "line" => $line, "column" => $column]);
+        $param = [
+            "containeruid" => $container_uid,
+            "line" => $line,
+            "column" => $column
+        ];
+        if ($uid > 0) {
+            $sql .= " and uid <> :uid:";
+            $param["uid"] = $uid;
+        }
+        $res = $this->lireParam($sql, $param);
         if (!empty($res)) {
             $number = $res["number"];
         }
@@ -1083,15 +1086,15 @@ class Container extends PpciModel
      * @param integer $column
      * @return integer
      */
-    function isSlotFull(int $uid, int $line, int $column): int
+    function isSlotFull(int $container_uid, int $line, int $column, int $uid = 0): int
     {
         $retour = 0;
         /**
          * search if the type of container has a limit by slot
          */
-        $dcontainer = $this->read($uid);
+        $dcontainer = $this->read($container_uid);
         if ($dcontainer["nbobject_by_slot"] > 0) {
-            $actual = $this->getNumberObjectsBySlot($uid, $line, $column);
+            $actual = $this->getNumberObjectsBySlot($container_uid, $line, $column, $uid);
             if ($actual >= $dcontainer["nbobject_by_slot"]) {
                 $retour = 1;
             }
@@ -1129,5 +1132,17 @@ class Container extends PpciModel
         and uid <> :uid:
         ";
         return $this->readParam($sql, ["uid" => $uid, "identifier" => $identifier]);
+    }
+    function verifyLineColumn (int $uid, int $line, int $column) {
+        $sql = "SELECT lines, columns from container 
+        join container_type using (container_type_id) 
+        where uid = :uid:";
+        $data = $this->readParam($sql, ["uid"=>$uid]);
+        if ($line > $data["lines"] || $column > $data["columns"]) {
+            return false;
+        } else {
+            return true;
+        }
+
     }
 }

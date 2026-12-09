@@ -15,10 +15,14 @@ class LoginGestionLib extends PpciLibrary
 
     function list()
     {
+        /**
+         * @var SmartyPpci
+         */
         $vue = service("Smarty");
         $data = $this->dataclass->getlist();
         $vue->set($data, "data");
         $vue->set("ppci/ident/loginliste.tpl", "corps");
+        $vue->help("login");
         return $vue->send();
     }
     function change()
@@ -38,6 +42,7 @@ class LoginGestionLib extends PpciLibrary
         } catch (\Exception $e) {
             $this->message->set($e->getMessage(), true);
         }
+        $vue->help("login");
         return $vue->send();
     }
     function write()

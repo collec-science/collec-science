@@ -1,5 +1,12 @@
 <div class="container">
-	<h2>{t}Paramètres pérennes de l'application{/t}</h2>
+	<div class="row align-items-center">
+		<div class="col-auto">
+			<h2>{t}Paramètres pérennes de l'application{/t}</h2>
+		</div>
+		<div class="col-auto">
+			{$help}
+		</div>
+	</div>
 	<div class="row">
 		<form id="dbparam" class="form-horizontal" method="post" action="dbparamWriteGlobal">
 			<input type="hidden" name="moduleBase" value="dbparam">
@@ -17,8 +24,7 @@
 					<tr>
 						<td>{$data[lst].dbparam_name}</td>
 						<td>
-							<input class="form-control" name="id:{$data[lst].dbparam_id}"
-								value="{$data[lst].dbparam_value}">
+							<input class="form-control" name="id:{$data[lst].dbparam_id}" value="{$data[lst].dbparam_value}">
 						</td>
 						<td>
 							{if $locale == 'fr'}

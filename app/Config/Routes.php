@@ -359,47 +359,54 @@ $routes->add('apiv1sampleList', 'SampleWs::getList');
 $routes->add('importTemplateChange', 'ImportTemplate::change');
 $routes->post('importTemplateGenerate', 'ImportTemplate::generate');
 /**
+ * ODK
+ */
+$routes->add("odkList", "Odk::list");
+$routes->add("odkChange", "Odk::change");
+$routes->post("odkWrite", "Odk::write");
+$routes->post("odkDelete", "Odk::delete");
+$routes->add("odkDisplay", "Odk::display");
+$routes->post("odkSampletypeWrite", "Odk::sampletypeWrite");
+$routes->post("odkSampletypeDelete", "Odk::sampletypeDelete");
+$routes->post("odkWriteComp", "Odk::writeComp");
+$routes->post("odkCalculate", "Odk::calculate");
+$routes->get("odkSpreadsheet", "Odk::spreadsheet");
+$routes->post("odkLinesWrite", "Odk::linesWrite");
+$routes->get("odkDuplicate", "Odk::duplicate");
+$routes->get("odkImport", "Odk::import");
+$routes->post("odkImportExec", "Odk::importExec");
+/**
+ * Elab
+ */
+$routes->add("elabDisplay", "Elab::display");
+$routes->post("elabModel", "Elab::generateModel");
+$routes->post("elabImport", "Elab::import");
+/**
  * Documentation
  */
-$routes->add('metadatafield_fr', '\Ppci\Controllers\Utils::markdown/documentation/metadata_field/metadatafield_fr.md');
 $routes->add('metadatafield_en', '\Ppci\Controllers\Utils::markdown/documentation/metadata_field/metadatafield_en.md');
-$routes->add('lendingsample_fr', '\Ppci\Controllers\Utils::markdown/documentation/lending_sample/lendingsample_fr.md');
 $routes->add('lendingsample_en', '\Ppci\Controllers\Utils::markdown/documentation/lending_sample/lendingsample_en.md');
-$routes->add('sampledisplay_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleDisplayFr.md');
 $routes->add('sampledisplay_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleDisplayEn.md');
-$routes->add('label_fr', '\Ppci\Controllers\Utils::markdown/documentation/parameters/labels/label_fr.md');
 $routes->add('label_en', '\Ppci\Controllers\Utils::markdown/documentation/parameters/labels/label_en.md');
-$routes->add('documentget_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/documentGetFr.md');
 $routes->add('documentget_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/documentGetEn.md');
-$routes->add('swidentification_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/identificationFr.md');
 $routes->add('swidentification_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/identificationEn.md');
-$routes->add('swapi_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/apiCallFr.md');
 $routes->add('swapi_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/apiCallEn.md');
-$routes->add('sampleWrite_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleWriteFr.md');
-$routes->add('sampleDelete_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleDeleteFr.md');
 $routes->add('sampleDelete_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleDeleteEn.md');
 $routes->add('sampleWrite_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleWriteEn.md');
-$routes->add('swmovementWrite_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/movementAddFr.md');
 $routes->add('swmovementWrite_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/movementAddEn.md');
-$routes->add('swsampleList_fr', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleListFr.md');
 $routes->add('swsampleList_en', '\Ppci\Controllers\Utils::markdown/documentation/webservices/sampleListEn.md');
-$routes->add("documents_fr", '\Ppci\Controllers\Utils::markdown/documentation/webservices/documentsFr.md');
 $routes->add("documents_en", '\Ppci\Controllers\Utils::markdown/documentation/webservices/documentsEn.md');
-$routes->add("documentSet_fr", '\Ppci\Controllers\Utils::markdown/documentation/webservices/documentSetFr.md');
 $routes->add("documentSet_en", '\Ppci\Controllers\Utils::markdown/documentation/webservices/documentSetEn.md');
-$routes->add('exportbatch_fr', '\Ppci\Controllers\Utils::markdown/documentation/import_export/batch_export_fr.md');
 $routes->add('exportbatch_en', '\Ppci\Controllers\Utils::markdown/documentation/import_export/batch_export_en.md');
-$routes->add('document_external_fr', '\Ppci\Controllers\Utils::markdown/documentation/document_external/document_external_fr.md');
 $routes->add('document_external_en', '\Ppci\Controllers\Utils::markdown/documentation/document_external/document_external_en.md');
-$routes->add('rights_general_fr', '\Ppci\Controllers\Utils::markdown/documentation/rights/rights_general_fr.md');
 $routes->add('rights_general_en', '\Ppci\Controllers\Utils::markdown/documentation/rights/rights_general_en.md');
-$routes->add('consult_sees_all_fr', '\Ppci\Controllers\Utils::markdown/documentation/consult_sees_all/consult_sees_all_fr.md');
 $routes->add('consult_sees_all_en', '\Ppci\Controllers\Utils::markdown/documentation/consult_sees_all/consult_sees_all_en.md');
-$routes->add('automaticsendmail_fr', '\Ppci\Controllers\Utils::markdown/documentation/collection/automaticsendmail_fr.md');
 $routes->add('automaticsendmail_en', '\Ppci\Controllers\Utils::markdown/documentation/collection/automaticsendmail_en.md');
-$routes->add('composite_fr', '\Ppci\Controllers\Utils::markdown/documentation/sample/composite_fr.md');
 $routes->add('composite_en', '\Ppci\Controllers\Utils::markdown/documentation/sample/composite_en.md');
 $routes->add('mailSmarty', 'MailSmarty::index');
+/**
+ * submenus
+ */
 $routes->add('objets', '\Ppci\Controllers\Utils::submenu/objets');
 $routes->add('movement', '\Ppci\Controllers\Utils::submenu/movement');
 $routes->add('importExport', '\Ppci\Controllers\Utils::submenu/importExport');
@@ -410,11 +417,6 @@ $routes->add('campaigns', '\Ppci\Controllers\Utils::submenu/campaigns');
 $routes->add('containerType', '\Ppci\Controllers\Utils::submenu/containerType');
 $routes->add('dbstructure', '\Ppci\Controllers\Utils::submenu/dbstructure');
 $routes->add('administration', '\Ppci\Controllers\Utils::submenu/administration');
-$routes->add('documentation_fr', '\Ppci\Controllers\Utils::submenu/documentation_fr');
-$routes->add('echantillon_fr', '\Ppci\Controllers\Utils::submenu/echantillon_fr');
-$routes->add('importExport_fr', '\Ppci\Controllers\Utils::submenu/importExport_fr');
-$routes->add('api_fr', '\Ppci\Controllers\Utils::submenu/api_fr');
-$routes->add('administration_fr', '\Ppci\Controllers\Utils::submenu/administration_fr');
 $routes->add('documentation_en', '\Ppci\Controllers\Utils::submenu/documentation_en');
 $routes->add('echantillon_en', '\Ppci\Controllers\Utils::submenu/echantillon_en');
 $routes->add('importExport_en', '\Ppci\Controllers\Utils::submenu/importExport_en');

@@ -37,7 +37,7 @@ class DatasetTemplate extends PpciLibrary
          */
         $this->vue->set($this->dataclass->getListe(2), "data");
         $this->vue->set("export/datasetTemplateList.tpl", "corps");
-        $this->vue->help("gestion/préparer-un-modèle-d'exportation.html#Créer_un_modèle_de_jeu_de_données_0");
+        $this->vue->help("datasetTemplate");
         return $this->vue->send();
     }
     function display()

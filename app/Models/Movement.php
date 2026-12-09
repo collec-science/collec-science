@@ -166,9 +166,11 @@ class Movement extends PpciModel
      * @param string $login
      * @param string $storage_location
      * @param string $comment
+     * @param string|int $column_number
+     * @param string|int $line_number
      * @return int
      */
-    function addMovement(int $uid, $date, $type, int $container_uid = 0, $login = null, $storage_location = null, $comment = null, $movement_reason_id = null, $column_number = 1, $line_number = 1)
+    function addMovement(int $uid, $date, int $type, int $container_uid = 0, $login = null, $storage_location = null, $comment = null, $movement_reason_id = null, $column_number = 1, $line_number = 1)
     {
         /*
          * Verifications
@@ -197,10 +199,16 @@ class Movement extends PpciModel
             }
         }
         if ($type == 1) {
-            if (strlen($column_number) == 0) {
+            if (!is_numeric($column_number)) {
+                $column_number = ord(strtoupper($column_number)) - 64;
+            }
+            if (!is_numeric($line_number)) {
+                $line_number = ord(strtoupper($line_number)) - 64;
+            }
+            if (!$column_number > 0) {
                 $column_number = 1;
             }
-            if (strlen($line_number) == 0) {
+            if (!$line_number > 0) {
                 $line_number = 1;
             }
             /**

@@ -310,13 +310,13 @@
 					<div class="row">
 						<label for="line_number" class="form-label col-4">{t}N° de ligne :{/t}</label>
 						<div class="col-8">
-							<input id="line_number" name="line_number" value="{$data.line_number}" class="form-control nombre slotFull" title="{t}N° de la ligne de rangement dans le contenant{/t}">
+							<input id="line_number" name="line_number" value="{$data.line_number}" class="form-control slotFull" title="{t}N° de la ligne de rangement dans le contenant{/t}">
 						</div>
 					</div>
 					<div class="row">
 						<label for="column_number" class="form-label col-4">{t}N° de colonne :{/t}</label>
 						<div class="col-8">
-							<input id="column_number" name="column_number" value="{$data.column_number}" class="form-control nombre slotFull" title="{t}N° de la colonne de rangement dans le contenant{/t}">
+							<input id="column_number" name="column_number" value="{$data.column_number}" class="form-control slotFull" title="{t}N° de la colonne de rangement dans le contenant{/t}">
 						</div>
 					</div>
 					{/if}

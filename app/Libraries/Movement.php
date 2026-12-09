@@ -112,12 +112,6 @@ class Movement extends PpciLibrary
     function fastInputWrite()
     {
         try {
-            if (!is_numeric($_REQUEST["column_number"])) {
-                $_REQUEST["column_number"] = ord(strtoupper($_REQUEST["column_number"])) - 64;
-            }
-            if (!is_numeric($_REQUEST["line_number"])) {
-                $_REQUEST["line_number"] = ord(strtoupper($_REQUEST["line_number"])) - 64;
-            }
             $this->dataclass->addMovement(
                 $_REQUEST["object_uid"],
                 $_REQUEST["movement_date"],
@@ -267,12 +261,6 @@ class Movement extends PpciLibrary
     function smallMovementWrite()
     {
         try {
-            if (!is_numeric($_POST["column_number"])) {
-                $_POST["column_number"] = ord(strtoupper($_POST["column_number"])) - 64;
-            }
-            if (!is_numeric($_POST["line_number"])) {
-                $_POST["line_number"] = ord(strtoupper($_POST["line_number"])) - 64;
-            }
             $this->dataclass->addMovement(
                 $_POST["object_uid"],
                 null,
@@ -295,12 +283,6 @@ class Movement extends PpciLibrary
     function smallMovementWriteAjax()
     {
         try {
-             if (!is_numeric($_POST["column_number"])) {
-                $_POST["column_number"] = ord(strtoupper($_POST["column_number"])) - 64;
-            }
-            if (!is_numeric($_POST["line_number"])) {
-                $_POST["line_number"] = ord(strtoupper($_POST["line_number"])) - 64;
-            }
             $this->dataclass->addMovement(
                 $_POST["object_uid"],
                 null,

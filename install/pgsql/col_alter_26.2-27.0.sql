@@ -41,8 +41,6 @@ COMMENT ON COLUMN col.odk.odk_project IS E'Name of the project in the ODK platfo
 -- ddl-end --
 COMMENT ON COLUMN col.odk.odk_name IS E'Name of the form';
 -- ddl-end --
-COMMENT ON COLUMN col.odk.odk_code IS E'Code of the odk form. Used when generate identifiers to the samples';
--- ddl-end --
 COMMENT ON COLUMN col.odk.odk_description IS E'Description of the form';
 -- ddl-end --
 COMMENT ON COLUMN col.odk.odk_version IS E'Version of the odk form';
@@ -88,8 +86,6 @@ CREATE TABLE col.odk_sampletype (
 );
 -- ddl-end --
 COMMENT ON TABLE col.odk_sampletype IS E'List of types of samples usable in the odk form';
--- ddl-end --
-COMMENT ON COLUMN col.odk_sampletype.parent_sampletype_id IS E'Id of the sample type parent when the current sample type is only a subsample';
 -- ddl-end --
 COMMENT ON COLUMN col.odk_sampletype.sampletype_order IS E'Sort order of the sample types';
 -- ddl-end --
@@ -241,13 +237,6 @@ ON DELETE SET NULL ON UPDATE CASCADE;
 ALTER TABLE col.odk_choice ADD CONSTRAINT odk_fk FOREIGN KEY (odk_id)
 REFERENCES col.odk (odk_id) MATCH FULL
 ON DELETE SET NULL ON UPDATE CASCADE;
--- ddl-end --
-
--- object: rel_odk_sample_type_parent | type: CONSTRAINT --
--- ALTER TABLE col.odk_sampletype DROP CONSTRAINT IF EXISTS rel_odk_sample_type_parent CASCADE;
-ALTER TABLE col.odk_sampletype ADD CONSTRAINT rel_odk_sample_type_parent FOREIGN KEY (parent_sampletype_id)
-REFERENCES col.odk_sampletype (odk_sampletype_id) MATCH SIMPLE
-ON DELETE NO ACTION ON UPDATE NO ACTION;
 -- ddl-end --
 
 -- DROP TABLE IF EXISTS col.odk_identifier CASCADE;
